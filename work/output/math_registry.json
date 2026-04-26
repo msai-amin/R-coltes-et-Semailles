@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "T1",
+    "kind": "master-theme",
+    "name_fr": "Produits tensoriels topologiques / espaces nucléaires",
+    "name_en": "Topological tensor products / nuclear spaces",
+    "year": "1950–1955",
+    "n_paragraphs": 3,
+    "n_pages": 3,
+    "page_min": 44,
+    "page_max": 588,
+    "sections_top5": [
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Galois",
+        "count": 2
+      },
+      {
+        "name": "Teichmüller",
+        "count": 2
+      },
+      {
+        "name": "Riemann",
+        "count": 1
+      },
+      {
+        "name": "Hodge",
+        "count": 1
+      },
+      {
+        "name": "Grothendieck",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1953",
+        "count": 2
+      },
+      {
+        "year": "1955",
+        "count": 2
+      },
+      {
+        "year": "1970",
+        "count": 1
+      },
+      {
+        "year": "1950",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 44,
+        "quote": "2.8. La vision - ou douze thèmes pour une harmonie Peut-être peut-on dire que la \"grande idée\" est le point de vue qui, non seulement se révèle nouveau et fé- cond, mais qui introduit dans la science un thème nouveau et vaste qui l’incarne. Et toute science, quand nous l’entendons non comme un instrument de pouvoir et de domination, mais comme aventure de connaissance de notre espèce à travers les âges, n’est autre chose que cette harmonie, plus ou moins vaste et plus ou plus riche d’une époque à l’autre, qui se déploie au cours des générations et des siècles, par le délicat contrepoint de tou…"
+      },
+      {
+        "page": 45,
+        "quote": "Parmi ces thèmes, le plus vaste par sa portée me paraît être celui des topos, qui fournit l’idée d’une synthèse de la géométrie algébrique, de la topologie et de l’arithmétique. Le plus vaste par l’étendue des développements auxquels il a donné lieu dès à présent, est le thème des schémas. (Voir à ce sujet la note de b. de p. (*) page 20.) C’est lui qui fournit le cadre \"par excellence\" de huit autres parmi les thèmes envisagés (savoir, tous les autres à l’exclusion des thèmes 1, 5 et 10), en même temps qu’il fournit la notion centrale pour un renouvellement de fond en comble de la géométrie a…"
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "kind": "master-theme",
+    "name_fr": "Dualité continue/discrète (catégories dérivées, six opérations)",
+    "name_en": "Continuous/discrete duality (derived categories, six operations)",
+    "year": "1956–1963",
+    "n_paragraphs": 208,
+    "n_pages": 148,
+    "page_min": 44,
+    "page_max": 906,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 117
+      },
+      {
+        "number": "15.2",
+        "title": "VIlI L’ Elève - alias le Patron . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 16
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 13
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 11
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 10
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 90
+      },
+      {
+        "name": "Mebkhout",
+        "count": 90
+      },
+      {
+        "name": "Verdier",
+        "count": 75
+      },
+      {
+        "name": "Hodge",
+        "count": 26
+      },
+      {
+        "name": "Grothendieck",
+        "count": 24
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1963",
+        "count": 32
+      },
+      {
+        "year": "1970",
+        "count": 21
+      },
+      {
+        "year": "1976",
+        "count": 21
+      },
+      {
+        "year": "1981",
+        "count": 16
+      },
+      {
+        "year": "1955",
+        "count": 15
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      }
+    ]
+  },
+  {
+    "id": "T3",
+    "kind": "master-theme",
+    "name_fr": "Yoga Riemann–Roch–Grothendieck (K-théorie)",
+    "name_en": "Riemann–Roch–Grothendieck yoga (K-theory)",
+    "year": "1957",
+    "n_paragraphs": 35,
+    "n_pages": 29,
+    "page_min": 44,
+    "page_max": 907,
+    "sections_top5": [
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 11
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 8
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "18.1",
+        "title": "L’ Eloge Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Riemann",
+        "count": 32
+      },
+      {
+        "name": "Grothendieck",
+        "count": 19
+      },
+      {
+        "name": "Deligne",
+        "count": 12
+      },
+      {
+        "name": "Weil",
+        "count": 6
+      },
+      {
+        "name": "Mebkhout",
+        "count": 5
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1957",
+        "count": 11
+      },
+      {
+        "year": "1970",
+        "count": 7
+      },
+      {
+        "year": "1955",
+        "count": 7
+      },
+      {
+        "year": "1965",
+        "count": 5
+      },
+      {
+        "year": "1966",
+        "count": 5
+      }
+    ],
+    "quotes": [
+      {
+        "page": 46,
+        "quote": "un même et vaste contrepoint - dans une harmonie qui les assemble, les porte en avant et donne à chacun un sens, un mouvement et une plénitude auxquels participent tous les autres. Chacun des thèmes partiels semble, naître de cette harmonie plus vaste et en renaître à nouveau au fil des instants, bien plus que celle-ci n’apparaît comme une \"somme\" ou comme un \"résultat\", de thèmes constituants qui préexisteraient à elle. Et à dire vrai, je ne peux me défendre de ce sentiment (sans doute saugrenu. . . ) que d’une certaine façon c’est bien cette harmonie, non encore apparue mais qui sûrement \"ex…"
+      },
+      {
+        "page": 508,
+        "quote": "de bombinage, mais bien d’ \"aspect titanesque\", de \"vingt volumes\", \"dégagé problèmes essentiels\", \"plus grande généralité naturelle\" (sic), école \"nourrie par la générosité avec laquelle il communiquait ses idées\", \"théories d’une profondeur légendaire \", \"renouvelé fondements\", \"ouvert nouvelles applications\", notions \"si naturelles qu’il nous est difficile d’imaginer l’effort qu’elles ont coûté\" (pour ne pas dire qu’elles étaient \u0005 p. 563 \"faciles\" - mais ça, j’ai pris soin moi-même de bien le préciser111 (***)), \"grande attention à la terminologie\" (pour ne pas dire \"bombinage\"), \"ancêtres…"
+      }
+    ]
+  },
+  {
+    "id": "T4",
+    "kind": "master-theme",
+    "name_fr": "Schémas",
+    "name_en": "Schemes",
+    "year": "1958–",
+    "n_paragraphs": 229,
+    "n_pages": 170,
+    "page_min": 44,
+    "page_max": 908,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 77
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 29
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 24
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "18.4",
+        "title": "La danse macabre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 11
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 102
+      },
+      {
+        "name": "Mebkhout",
+        "count": 56
+      },
+      {
+        "name": "Serre",
+        "count": 37
+      },
+      {
+        "name": "Weil",
+        "count": 34
+      },
+      {
+        "name": "Hodge",
+        "count": 33
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 27
+      },
+      {
+        "year": "1966",
+        "count": 22
+      },
+      {
+        "year": "1963",
+        "count": 22
+      },
+      {
+        "year": "1965",
+        "count": 16
+      },
+      {
+        "year": "1968",
+        "count": 15
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      }
+    ]
+  },
+  {
+    "id": "T5",
+    "kind": "master-theme",
+    "name_fr": "Topos",
+    "name_en": "Topoi",
+    "year": "1958–1963",
+    "n_paragraphs": 113,
+    "n_pages": 85,
+    "page_min": 31,
+    "page_max": 908,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 28
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 9
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 8
+      },
+      {
+        "number": "2.14",
+        "title": "Mutation de la notion d’espace - ou le souffle et la foi . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 29
+      },
+      {
+        "name": "Weil",
+        "count": 19
+      },
+      {
+        "name": "Serre",
+        "count": 14
+      },
+      {
+        "name": "Grothendieck",
+        "count": 11
+      },
+      {
+        "name": "Mebkhout",
+        "count": 11
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 14
+      },
+      {
+        "year": "1955",
+        "count": 14
+      },
+      {
+        "year": "1958",
+        "count": 7
+      },
+      {
+        "year": "1981",
+        "count": 6
+      },
+      {
+        "year": "1968",
+        "count": 6
+      }
+    ],
+    "quotes": [
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      },
+      {
+        "page": 46,
+        "quote": "un même et vaste contrepoint - dans une harmonie qui les assemble, les porte en avant et donne à chacun un sens, un mouvement et une plénitude auxquels participent tous les autres. Chacun des thèmes partiels semble, naître de cette harmonie plus vaste et en renaître à nouveau au fil des instants, bien plus que celle-ci n’apparaît comme une \"somme\" ou comme un \"résultat\", de thèmes constituants qui préexisteraient à elle. Et à dire vrai, je ne peux me défendre de ce sentiment (sans doute saugrenu. . . ) que d’une certaine façon c’est bien cette harmonie, non encore apparue mais qui sûrement \"ex…"
+      }
+    ]
+  },
+  {
+    "id": "T6",
+    "kind": "master-theme",
+    "name_fr": "Cohomologie étale et ℓ-adique",
+    "name_en": "Étale and ℓ-adic cohomology",
+    "year": "1962–1966",
+    "n_paragraphs": 172,
+    "n_pages": 131,
+    "page_min": 44,
+    "page_max": 916,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 91
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 16
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 9
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 8
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 8
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 91
+      },
+      {
+        "name": "Verdier",
+        "count": 56
+      },
+      {
+        "name": "Mebkhout",
+        "count": 33
+      },
+      {
+        "name": "Weil",
+        "count": 31
+      },
+      {
+        "name": "Lefschetz",
+        "count": 26
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1963",
+        "count": 37
+      },
+      {
+        "year": "1966",
+        "count": 17
+      },
+      {
+        "year": "1976",
+        "count": 17
+      },
+      {
+        "year": "1965",
+        "count": 16
+      },
+      {
+        "year": "1977",
+        "count": 15
+      }
+    ],
+    "quotes": [
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      },
+      {
+        "page": 716,
+        "quote": "qu’il faut le faire ! Non pas par quelque austère \"obligation\" ou devoir qu’on s’imposerait, mais parce qu’on ne peut (ou du moins, que moi, je ne peux) en faire l’économie, si je veux établir un contact intime avec la chose sondée, y \"pénétrer\". C’est par ce travail-là, en se \"frottant\" aux choses qu’on veut connaître, à longueur de jours, de semaines voire d’années, qu’on les \"connaît\" en effet - et c’est de cette connaissance seulement, fruit d’un travail souvent ardu et qui ne paye pas de mine, que parfois autre chose jaillit, cette \"étincelle\" dont je parlais avant-hier, qui soudain renou…"
+      }
+    ]
+  },
+  {
+    "id": "T7",
+    "kind": "master-theme",
+    "name_fr": "Motifs / groupe de Galois motivique",
+    "name_en": "Motives / motivic Galois group",
+    "year": "1963–1968",
+    "n_paragraphs": 288,
+    "n_pages": 184,
+    "page_min": 31,
+    "page_max": 921,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 80
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 29
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 24
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 22
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 19
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 122
+      },
+      {
+        "name": "Hodge",
+        "count": 61
+      },
+      {
+        "name": "Galois",
+        "count": 42
+      },
+      {
+        "name": "Serre",
+        "count": 39
+      },
+      {
+        "name": "Weil",
+        "count": 35
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 51
+      },
+      {
+        "year": "1982",
+        "count": 29
+      },
+      {
+        "year": "1981",
+        "count": 20
+      },
+      {
+        "year": "1968",
+        "count": 19
+      },
+      {
+        "year": "1963",
+        "count": 19
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      }
+    ]
+  },
+  {
+    "id": "T8",
+    "kind": "master-theme",
+    "name_fr": "Cristaux / cohomologie cristalline",
+    "name_en": "Crystals / crystalline cohomology",
+    "year": "1966–1970",
+    "n_paragraphs": 169,
+    "n_pages": 114,
+    "page_min": 38,
+    "page_max": 916,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 117
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 10
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "18.4",
+        "title": "La danse macabre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Mebkhout",
+        "count": 86
+      },
+      {
+        "name": "Deligne",
+        "count": 72
+      },
+      {
+        "name": "Hodge",
+        "count": 29
+      },
+      {
+        "name": "Verdier",
+        "count": 21
+      },
+      {
+        "name": "Weil",
+        "count": 18
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1966",
+        "count": 26
+      },
+      {
+        "year": "1976",
+        "count": 16
+      },
+      {
+        "year": "1963",
+        "count": 15
+      },
+      {
+        "year": "1982",
+        "count": 12
+      },
+      {
+        "year": "1980",
+        "count": 12
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      }
+    ]
+  },
+  {
+    "id": "T9",
+    "kind": "master-theme",
+    "name_fr": "Algèbre topologique : ∞-champs, dérivateurs",
+    "name_en": "Topological algebra: ∞-stacks, derivators",
+    "year": "post-1970",
+    "n_paragraphs": 8,
+    "n_pages": 8,
+    "page_min": 44,
+    "page_max": 902,
+    "sections_top5": [
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "13.3",
+        "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "18.1",
+        "title": "L’ Eloge Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 4
+      },
+      {
+        "name": "Verdier",
+        "count": 4
+      },
+      {
+        "name": "Giraud",
+        "count": 3
+      },
+      {
+        "name": "Galois",
+        "count": 2
+      },
+      {
+        "name": "Riemann",
+        "count": 2
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 5
+      },
+      {
+        "year": "1955",
+        "count": 5
+      },
+      {
+        "year": "1975",
+        "count": 3
+      },
+      {
+        "year": "1968",
+        "count": 2
+      },
+      {
+        "year": "1983",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 902,
+        "quote": "Les trois \"chantiers\" (ou maisons, ou outils. . . ) à l’abandon, que je viens de passer en revue, concernent plus un langage algébrique commun, pour exprimer des situations géométriques les plus diverses, que telle situation géométrique particulière, telle la cohomologie des variétés algébriques. Si dans le deuxième chantier, celui que j’appelle \"algèbre topologique\", il m’arrive de côtoyer des questions sans doute profondes (comme telles questions liées aux groupes d’homotopie des sphères), c’est par accident, et non par propos délibéré. Ma principale motivation, là encore, a été et reste cel…"
+      },
+      {
+        "page": 550,
+        "quote": "conjectural encore, me paraît comme l’âme, ou tout au moins comme une partie névralgique entre toutes, de cette science nouvelle, si vaste que jusqu’à aujourd’hui je n’avais pas songé encore à lui donner un nom. On pourrait l’appeler, peut-être, la géométrie arithmétique, suggérant par ce nom l’image d’une \"géométrie\" que l’on développerait \"au dessus de la base absolue\" Spec Z, et qui admet des \"spécialisations\" aussi bien en les \"géométries algébriques\" traditionnelles des différentes caractéristiques, qu’en des notions géométriques \"transcendantes\" (au dessus des corps de base R, C ou Q` . …"
+      }
+    ]
+  },
+  {
+    "id": "T10",
+    "kind": "master-theme",
+    "name_fr": "Topologie modérée",
+    "name_en": "Tame topology",
+    "year": "post-1970",
+    "n_paragraphs": 14,
+    "n_pages": 13,
+    "page_min": 44,
+    "page_max": 926,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.20",
+        "title": "Coup d’oeil chez les voisins d’en face . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "9.8",
+        "title": "(40) La mathématique sportive . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Mebkhout",
+        "count": 4
+      },
+      {
+        "name": "Grothendieck",
+        "count": 3
+      },
+      {
+        "name": "Riemann",
+        "count": 2
+      },
+      {
+        "name": "Hodge",
+        "count": 2
+      },
+      {
+        "name": "Teichmüller",
+        "count": 2
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 2
+      },
+      {
+        "year": "1950",
+        "count": 2
+      },
+      {
+        "year": "1955",
+        "count": 2
+      },
+      {
+        "year": "1982",
+        "count": 2
+      },
+      {
+        "year": "1963",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 749,
+        "quote": "(*) (14 et 26 mai) A part les participants déjà nommés, j’ai eu connaissance nommément de la participation de Brylinski, Mal- grange et Laumon. Tous les trois étaient parfaitement au courant des travaux de Mebkhout, qui avait eu l’occasion d’informer chacun de façon circonstanciée, en dehors même de la conférence qu’il avait donnée au Colloque. Cela n’a pas empêché Bry- linski et Malgrange, dans leur article paru dans les Actes, qui utilise de façon essentielle les idées de Mebkhout et le théorème du bon Dieu, d’escamoter aussi bien le rôle crucial joué par l’apparition de ces idées nouvelles …"
+      },
+      {
+        "page": 204,
+        "quote": "telles informations imprévues ou telles autres, ce propos délibéré de \"fermeture partielle\" est aujourd’hui plus \u0005 p. 105 fort que jamais. Elle est même une nécessité, si je veux pouvoir suivre l’appel de ce qui me fascine le plus, sans pour autant donner encore \"ma vie à dévorer\" à dame mathématique ! Le \"brouillard\" pourtant me restitue plus que cette particularité, dont j’ai fini par me rendre compte depuis quelques années déjà (mieux vaut tard que jamais !). A un certain moment, ce réflexe est devenu comme un point d’honneur ; ce serait bien du diable si je n’arrive à \"avoir\" cet énoncé (à…"
+      }
+    ]
+  },
+  {
+    "id": "T11",
+    "kind": "master-theme",
+    "name_fr": "Géométrie anabélienne / Galois–Teichmüller",
+    "name_en": "Anabelian geometry / Galois–Teichmüller",
+    "year": "1968 + 1984 (Esquisse)",
+    "n_paragraphs": 9,
+    "n_pages": 9,
+    "page_min": 44,
+    "page_max": 872,
+    "sections_top5": [
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "6.2",
+        "title": "(6) Le Rêveur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "6.4",
+        "title": "(8) Rêve et démonstration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "12.4",
+        "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "16.1",
+        "title": "X Le Fourgon Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Galois",
+        "count": 5
+      },
+      {
+        "name": "Teichmüller",
+        "count": 3
+      },
+      {
+        "name": "Deligne",
+        "count": 3
+      },
+      {
+        "name": "Tate",
+        "count": 2
+      },
+      {
+        "name": "Faltings",
+        "count": 2
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1955",
+        "count": 3
+      },
+      {
+        "year": "1970",
+        "count": 2
+      },
+      {
+        "year": "1950",
+        "count": 2
+      },
+      {
+        "year": "1975",
+        "count": 2
+      },
+      {
+        "year": "1972",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 550,
+        "quote": "conjectural encore, me paraît comme l’âme, ou tout au moins comme une partie névralgique entre toutes, de cette science nouvelle, si vaste que jusqu’à aujourd’hui je n’avais pas songé encore à lui donner un nom. On pourrait l’appeler, peut-être, la géométrie arithmétique, suggérant par ce nom l’image d’une \"géométrie\" que l’on développerait \"au dessus de la base absolue\" Spec Z, et qui admet des \"spécialisations\" aussi bien en les \"géométries algébriques\" traditionnelles des différentes caractéristiques, qu’en des notions géométriques \"transcendantes\" (au dessus des corps de base R, C ou Q` . …"
+      },
+      {
+        "page": 872,
+        "quote": "\u0005 p. 1159 Note 1762 Comme les bonnes surprises ne viennent jamais seules, le lendemain du jour où j’ai pris connais- sance de l’article cité de Langlands, j’ai eu l’occasion aussi de parcourir le volume de Neantro Saavedra Rivano (auquel Langlands réfère abondamment), ayant nom \"Catégories tannakiennes\" (Lecture Notes in Mathematics 265, 1972). Parmi les neuf élèves (hommes) que j’ai eus avant mon départ, Saavedra avait été le seul dont à aucun moment je n’avais plus eu écho, et de ce fait, pas d’écho non plus qui m’aurait indiqué qu’il aurait tant soit peu pris la \"couleur\" ou \"l’odeur\" d’un …"
+      }
+    ]
+  },
+  {
+    "id": "T12",
+    "kind": "master-theme",
+    "name_fr": "Polyèdres réguliers / point de vue schématique",
+    "name_en": "Regular polyhedra / schematic point of view",
+    "year": "post-1970",
+    "n_paragraphs": 3,
+    "n_pages": 3,
+    "page_min": 44,
+    "page_max": 319,
+    "sections_top5": [
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Galois",
+        "count": 2
+      },
+      {
+        "name": "Teichmüller",
+        "count": 2
+      },
+      {
+        "name": "Riemann",
+        "count": 1
+      },
+      {
+        "name": "Hodge",
+        "count": 1
+      },
+      {
+        "name": "Grothendieck",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1955",
+        "count": 2
+      },
+      {
+        "year": "1970",
+        "count": 1
+      },
+      {
+        "year": "1953",
+        "count": 1
+      },
+      {
+        "year": "1950",
+        "count": 1
+      },
+      {
+        "year": "1977",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 44,
+        "quote": "2.8. La vision - ou douze thèmes pour une harmonie Peut-être peut-on dire que la \"grande idée\" est le point de vue qui, non seulement se révèle nouveau et fé- cond, mais qui introduit dans la science un thème nouveau et vaste qui l’incarne. Et toute science, quand nous l’entendons non comme un instrument de pouvoir et de domination, mais comme aventure de connaissance de notre espèce à travers les âges, n’est autre chose que cette harmonie, plus ou moins vaste et plus ou plus riche d’une époque à l’autre, qui se déploie au cours des générations et des siècles, par le délicat contrepoint de tou…"
+      },
+      {
+        "page": 45,
+        "quote": "Parmi ces thèmes, le plus vaste par sa portée me paraît être celui des topos, qui fournit l’idée d’une synthèse de la géométrie algébrique, de la topologie et de l’arithmétique. Le plus vaste par l’étendue des développements auxquels il a donné lieu dès à présent, est le thème des schémas. (Voir à ce sujet la note de b. de p. (*) page 20.) C’est lui qui fournit le cadre \"par excellence\" de huit autres parmi les thèmes envisagés (savoir, tous les autres à l’exclusion des thèmes 1, 5 et 10), en même temps qu’il fournit la notion centrale pour un renouvellement de fond en comble de la géométrie a…"
+      }
+    ]
+  },
+  {
+    "id": "NT1",
+    "kind": "named-theorem",
+    "name_fr": "Théorème de Riemann–Roch–Grothendieck",
+    "name_en": "Grothendieck's Riemann–Roch theorem",
+    "year": "",
+    "n_paragraphs": 20,
+    "n_pages": 17,
+    "page_min": 44,
+    "page_max": 751,
+    "sections_top5": [
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "18.1",
+        "title": "L’ Eloge Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "6.9",
+        "title": "(13) force et épaisseur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Riemann",
+        "count": 20
+      },
+      {
+        "name": "Grothendieck",
+        "count": 11
+      },
+      {
+        "name": "Mebkhout",
+        "count": 5
+      },
+      {
+        "name": "Deligne",
+        "count": 5
+      },
+      {
+        "name": "Verdier",
+        "count": 3
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1955",
+        "count": 7
+      },
+      {
+        "year": "1957",
+        "count": 6
+      },
+      {
+        "year": "1970",
+        "count": 4
+      },
+      {
+        "year": "1965",
+        "count": 4
+      },
+      {
+        "year": "1966",
+        "count": 4
+      }
+    ],
+    "quotes": [
+      {
+        "page": 749,
+        "quote": "(*) (14 et 26 mai) A part les participants déjà nommés, j’ai eu connaissance nommément de la participation de Brylinski, Mal- grange et Laumon. Tous les trois étaient parfaitement au courant des travaux de Mebkhout, qui avait eu l’occasion d’informer chacun de façon circonstanciée, en dehors même de la conférence qu’il avait donnée au Colloque. Cela n’a pas empêché Bry- linski et Malgrange, dans leur article paru dans les Actes, qui utilise de façon essentielle les idées de Mebkhout et le théorème du bon Dieu, d’escamoter aussi bien le rôle crucial joué par l’apparition de ces idées nouvelles …"
+      },
+      {
+        "page": 384,
+        "quote": "choses évidentes, ce travail représente le \"tour de force\" technique le plus vaste que j’aie accompli dans mon oeuvre de mathématicien111 (**). Ces deux séminaires sont pour moi indissolublement liés. Ils représentent, dans leur unité, à la fois la vision, et l’outil - les topos, et un formalisme complet de la cohomologie étale. Alors que la vision reste récusée encore aujourd’hui, l’outil a depuis près de vingt ans profondément re- nouvelé la géométrie algébrique dans son aspect pour moi le plus fascinant de tous - l’aspect \"arithmétique\", appréhendé par une intuition, et par un bagage concep…"
+      }
+    ]
+  },
+  {
+    "id": "NT2",
+    "kind": "named-theorem",
+    "name_fr": "Théorème des points fixes de Lefschetz",
+    "name_en": "Lefschetz fixed-point theorem",
+    "year": "",
+    "n_paragraphs": 5,
+    "n_pages": 5,
+    "page_min": 50,
+    "page_max": 752,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "2.11",
+        "title": "L’éventail magique - ou l’innocence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "15.2",
+        "title": "VIlI L’ Elève - alias le Patron . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Lefschetz",
+        "count": 4
+      },
+      {
+        "name": "Verdier",
+        "count": 4
+      },
+      {
+        "name": "Weil",
+        "count": 3
+      },
+      {
+        "name": "Serre",
+        "count": 2
+      },
+      {
+        "name": "Mebkhout",
+        "count": 2
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1963",
+        "count": 4
+      },
+      {
+        "year": "1955",
+        "count": 3
+      },
+      {
+        "year": "1966",
+        "count": 2
+      },
+      {
+        "year": "1970",
+        "count": 2
+      },
+      {
+        "year": "1958",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      },
+      {
+        "page": 698,
+        "quote": "points de X 490 (*)). La rationalité de la fonction L d’une variété X générale avait été établie par Dwork en 1950, par des méthodes \"p-adiques\" non cohomologiques. Cette méthode avait donc l’inconvénient de ne pas fournir d’in- terprétation cohomologique de la fonction L, et par suite ne se prête pas à une approche des autres conjectures, pour X projective non singulière. Dans ce dernier cas, l’existence d’un formalisme de cohomologie (sur un \"corps de coefficients\" R de caractéristique nulle), incluant la dualité de Poincaré pour les variétés projectives non singulières, et un formalisme des…"
+      }
+    ]
+  },
+  {
+    "id": "NT3",
+    "kind": "named-theorem",
+    "name_fr": "GAGA (Serre)",
+    "name_en": "GAGA (Serre)",
+    "year": "",
+    "n_paragraphs": 4,
+    "n_pages": 4,
+    "page_min": 50,
+    "page_max": 878,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "2.11",
+        "title": "L’éventail magique - ou l’innocence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Serre",
+        "count": 4
+      },
+      {
+        "name": "Tate",
+        "count": 2
+      },
+      {
+        "name": "Weil",
+        "count": 1
+      },
+      {
+        "name": "Leray",
+        "count": 1
+      },
+      {
+        "name": "Zariski",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1962",
+        "count": 2
+      },
+      {
+        "year": "1958",
+        "count": 1
+      },
+      {
+        "year": "1966",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 878,
+        "quote": "appellent, eux aussi, tannakiennes. Visiblement, c’est là une notion fondamentale, utilisée depuis des années par des gens comme Langlands, Deligne, Serre et d’autres, et promis à un brillant avenir. Personne certes ne croira que c’est un certain Saavedra, cité deux ou trois fois en passant dans cet article, qui est l’auteur de cette notion cruciale, et du formalisme d’une grande finesse auquel elle donne lieu. Le ton même de l’article des deux brillants auteurs, reprenant le sujet avec toute la maestria qu’on connaît à l’auteur principal, ne \u0005 p. 1169 laisse d’ailleurs subsister à ce sujet au…"
+      },
+      {
+        "page": 812,
+        "quote": "(c1) Les mémoires défaillantes - ou la Nouvelle Histoire (30 mai) Six semaines après avoir écrit les pages précédentes, j’ouvre ici une parenthèse dans le récit des mésaventures de mon ami Zoghman, pour m’attarder quelque peu sur le \"fait nouveau\" auquel il est fait allusion dans une précédente note de bas de page (note793 (*) page 1061). On pourra lire les pages qui vont suivre comme un complément intéressant sur la floraison du \"nouveau style\" dont il a été question par ailleurs(*), lequel style excelle dans l’art d’écrire (à la satisfaction de tous. . . ) une \"Nouvelle Histoire\" (d’un certa…"
+      }
+    ]
+  },
+  {
+    "id": "NT4",
+    "kind": "named-theorem",
+    "name_fr": "Conjectures de Weil (démontrées par Deligne)",
+    "name_en": "Weil conjectures (proven by Deligne)",
+    "year": "",
+    "n_paragraphs": 94,
+    "n_pages": 83,
+    "page_min": 50,
+    "page_max": 902,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 34
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 8
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Weil",
+        "count": 93
+      },
+      {
+        "name": "Deligne",
+        "count": 54
+      },
+      {
+        "name": "Serre",
+        "count": 28
+      },
+      {
+        "name": "Hodge",
+        "count": 24
+      },
+      {
+        "name": "Lefschetz",
+        "count": 15
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 19
+      },
+      {
+        "year": "1968",
+        "count": 12
+      },
+      {
+        "year": "1981",
+        "count": 10
+      },
+      {
+        "year": "1963",
+        "count": 9
+      },
+      {
+        "year": "1955",
+        "count": 7
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 716,
+        "quote": "qu’il faut le faire ! Non pas par quelque austère \"obligation\" ou devoir qu’on s’imposerait, mais parce qu’on ne peut (ou du moins, que moi, je ne peux) en faire l’économie, si je veux établir un contact intime avec la chose sondée, y \"pénétrer\". C’est par ce travail-là, en se \"frottant\" aux choses qu’on veut connaître, à longueur de jours, de semaines voire d’années, qu’on les \"connaît\" en effet - et c’est de cette connaissance seulement, fruit d’un travail souvent ardu et qui ne paye pas de mine, que parfois autre chose jaillit, cette \"étincelle\" dont je parlais avant-hier, qui soudain renou…"
+      }
+    ]
+  },
+  {
+    "id": "NT5",
+    "kind": "named-theorem",
+    "name_fr": "Correspondance de Riemann–Hilbert",
+    "name_en": "Riemann–Hilbert correspondence",
+    "year": "",
+    "n_paragraphs": 24,
+    "n_pages": 21,
+    "page_min": 106,
+    "page_max": 877,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "3.16",
+        "title": "Amende honorable - ou l’esprit du temps (2) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "13.1",
+        "title": "I L’élève posthume . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "13.3",
+        "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Riemann",
+        "count": 24
+      },
+      {
+        "name": "Hilbert",
+        "count": 24
+      },
+      {
+        "name": "Deligne",
+        "count": 20
+      },
+      {
+        "name": "Mebkhout",
+        "count": 17
+      },
+      {
+        "name": "Verdier",
+        "count": 14
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1980",
+        "count": 13
+      },
+      {
+        "year": "1981",
+        "count": 7
+      },
+      {
+        "year": "1984",
+        "count": 5
+      },
+      {
+        "year": "1982",
+        "count": 4
+      },
+      {
+        "year": "1979",
+        "count": 4
+      }
+    ],
+    "quotes": [
+      {
+        "page": 338,
+        "quote": "alors) par quelque chose comme : quelle idée de donner un tel nom à une chose mathématique ! Ou même à \u0005 p. 294 toute autre chose ou être vivant, sauf à la rigueur à une personne - car il est évident que de toutes les \"choses\" de l’univers, nous autres humains sommes les seuls à qui ce terme puisse parfois s’appliquer. . . Il me semble bien (sans en être entièrement sûr) que ce n’est nul autre que Deligne lui-même qui m’a pour la première fois parlé des faisceaux dits \"pervers\", quand il est passé chez moi après le Colloque de Luminy17 (*). Ça a même dû être une des dernières conversations mat…"
+      },
+      {
+        "page": 749,
+        "quote": "(*) (14 et 26 mai) A part les participants déjà nommés, j’ai eu connaissance nommément de la participation de Brylinski, Mal- grange et Laumon. Tous les trois étaient parfaitement au courant des travaux de Mebkhout, qui avait eu l’occasion d’informer chacun de façon circonstanciée, en dehors même de la conférence qu’il avait donnée au Colloque. Cela n’a pas empêché Bry- linski et Malgrange, dans leur article paru dans les Actes, qui utilise de façon essentielle les idées de Mebkhout et le théorème du bon Dieu, d’escamoter aussi bien le rôle crucial joué par l’apparition de ces idées nouvelles …"
+      }
+    ]
+  },
+  {
+    "id": "NT6",
+    "kind": "named-theorem",
+    "name_fr": "Formule de multiplicité de Kazhdan–Lusztig",
+    "name_en": "Kazhdan–Lusztig multiplicity formula",
+    "year": "",
+    "n_paragraphs": 14,
+    "n_pages": 13,
+    "page_min": 261,
+    "page_max": 878,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "13.1",
+        "title": "I L’élève posthume . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Kazhdan",
+        "count": 14
+      },
+      {
+        "name": "Lusztig",
+        "count": 14
+      },
+      {
+        "name": "Mebkhout",
+        "count": 10
+      },
+      {
+        "name": "Deligne",
+        "count": 9
+      },
+      {
+        "name": "Riemann",
+        "count": 6
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1980",
+        "count": 14
+      },
+      {
+        "year": "1981",
+        "count": 6
+      },
+      {
+        "year": "1979",
+        "count": 3
+      },
+      {
+        "year": "1984",
+        "count": 2
+      },
+      {
+        "year": "1978",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 878,
+        "quote": "appellent, eux aussi, tannakiennes. Visiblement, c’est là une notion fondamentale, utilisée depuis des années par des gens comme Langlands, Deligne, Serre et d’autres, et promis à un brillant avenir. Personne certes ne croira que c’est un certain Saavedra, cité deux ou trois fois en passant dans cet article, qui est l’auteur de cette notion cruciale, et du formalisme d’une grande finesse auquel elle donne lieu. Le ton même de l’article des deux brillants auteurs, reprenant le sujet avec toute la maestria qu’on connaît à l’auteur principal, ne \u0005 p. 1169 laisse d’ailleurs subsister à ce sujet au…"
+      },
+      {
+        "page": 816,
+        "quote": "Je présume, d’après cette lettre, que Deligne avait dû informer les deux mathématiciens soviétiques sur le théorème du bon Dieu, peut-être en leur suggérant qu’il pourrait servir à prouver la conjecture en question ; soit qu’il s’en soit rendu compte par lui-même, soit que le bruit courait déjà que Brylinski aurait des idées à ce sujet. L’exposé de Mebkhout qui avait \"déclenché\" Brylinski était de janvier 1980 déjà. Les articles de Brylinski-Kashiwara d’une part, de Beilinson-Bernstein de l’autre, prouvant la célèbre conjecture en utilisant \u0005 p. 1071 le théorème non nommé d’un inconnu encore m…"
+      }
+    ]
+  },
+  {
+    "id": "NT7",
+    "kind": "named-theorem",
+    "name_fr": "Théorème de bidualité pour les 𝒟-modules (Mebkhout)",
+    "name_en": "Biduality theorem for 𝒟-modules (Mebkhout)",
+    "year": "",
+    "n_paragraphs": 56,
+    "n_pages": 48,
+    "page_min": 263,
+    "page_max": 902,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 42
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Mebkhout",
+        "count": 32
+      },
+      {
+        "name": "Verdier",
+        "count": 27
+      },
+      {
+        "name": "Deligne",
+        "count": 27
+      },
+      {
+        "name": "Lefschetz",
+        "count": 11
+      },
+      {
+        "name": "Grothendieck",
+        "count": 8
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1963",
+        "count": 12
+      },
+      {
+        "year": "1978",
+        "count": 11
+      },
+      {
+        "year": "1981",
+        "count": 10
+      },
+      {
+        "year": "1976",
+        "count": 10
+      },
+      {
+        "year": "1977",
+        "count": 9
+      }
+    ],
+    "quotes": [
+      {
+        "page": 810,
+        "quote": "bablement plus tôt, par Kawai et Kashiwara\", en référant au \"Reconstruction theorem\" qu’il attribue à ces auteurs (en référant à p. 116 dans l’article des auteurs cités, dans le \"Seminar on Micro-local Analysis\" Guillemin, Annals of Math : Etudies, n◦ 93). Cette appréciation du référée, qui est censé savoir de quoi il parle, est scandaleuse à deux titres, et montre qu’il est partie prenante d’une même escroquerie, en connivence avec (pour le moment) Kashiwara et Bry- \u0005 p. 1061 linski. Il serait déjà scandaleux, sur une simple présomption784 (*) d’antériorité de résultats obtenus indépen- damme…"
+      },
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      }
+    ]
+  },
+  {
+    "id": "NT8",
+    "kind": "named-theorem",
+    "name_fr": "FAC — Faisceaux algébriques cohérents (Serre)",
+    "name_en": "FAC — Faisceaux algébriques cohérents (Serre)",
+    "year": "",
+    "n_paragraphs": 30,
+    "n_pages": 29,
+    "page_min": 33,
+    "page_max": 896,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "8.5",
+        "title": "(29) Le Père ennemi (1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Serre",
+        "count": 11
+      },
+      {
+        "name": "Weil",
+        "count": 6
+      },
+      {
+        "name": "Grothendieck",
+        "count": 5
+      },
+      {
+        "name": "Deligne",
+        "count": 5
+      },
+      {
+        "name": "Mebkhout",
+        "count": 4
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 17
+      },
+      {
+        "year": "1955",
+        "count": 7
+      },
+      {
+        "year": "1945",
+        "count": 4
+      },
+      {
+        "year": "1969",
+        "count": 3
+      },
+      {
+        "year": "1948",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 175,
+        "quote": "8.5. (29) Le Père ennemi (1) Le genre d’élèves qui ont commencé à travailler avec moi après le tournant de 1970, dans le milieu complètement différent d’une université de province, a été très différent aussi des élèves d’avant. Il n’y a en a plus eu que deux qui ont travaillé avec moi au niveau d’une thèse de doctorat d’état. Le travail des autres s’est situé au niveau du DEA ou de thèses de doctorat de troisième cycle. Je devrais encore inclure un bon nombre d’étudiants qui ont accroché fortement à certains \"cours\" d’initiation à la recherche, lesquels ont été l’occasion pour eux de se poser …"
+      },
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      }
+    ]
+  },
+  {
+    "id": "NT9",
+    "kind": "named-theorem",
+    "name_fr": "Formule de Künneth",
+    "name_en": "Künneth formula",
+    "year": "",
+    "n_paragraphs": 3,
+    "n_pages": 2,
+    "page_min": 681,
+    "page_max": 717,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 2
+      },
+      {
+        "name": "Mebkhout",
+        "count": 1
+      },
+      {
+        "name": "Hironaka",
+        "count": 1
+      },
+      {
+        "name": "Riemann",
+        "count": 1
+      },
+      {
+        "name": "Hilbert",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 1
+      },
+      {
+        "year": "1963",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 681,
+        "quote": "sans doute, que c’est par acte de charité qu’on a débarrassé SGA 5 de ce triste état (zéro), pour en faire le bel exposé que voilà dans un brillant volume. . . Quant à l’exposé dont s’était chargé Illusie (l’ex-chapitre II), disparu de SGA 5 pour réapparaître (sous forme refaite à neuf) comme appendice à l’exposé de Deligne sur les théorèmes de finitude en cohomologie étale, il développait les théorèmes de finitude pertinents pour les Ri f∗ (sous des hypothèses de \"pureté\" et de \"résolution\", voir la note de b. de p.(***) page 841), et les théorèmes du type \"Künneth générique\" et \"locale acycl…"
+      },
+      {
+        "page": 681,
+        "quote": "(***) Il s’agit des résultats de finitude (déjà mentionnée trois notes de b. de p. plus haut et dans celle qui y est citée), comblant en quelques pages deux lacunes du séminaire-mère SGA 5, plus un exposé sur les formules de points fixes \"modulo\" `n et p. Le problème d’expliciter de telles formules, et la conjecture pertinente pour une expression mod p de la fonction L d’Artin-Weil pour un schéma de type fini, sur un corps fini avaient été posés par moi dès le séminaire SGA 5, et faisaient partie sûrement des problèmes (indignes de toute mention dans l’introduction d’Illusie à SGA 5) posés dan…"
+      }
+    ]
+  },
+  {
+    "id": "CJ1",
+    "kind": "conjecture",
+    "name_fr": "Conjectures standard sur les cycles algébriques",
+    "name_en": "Standard conjectures (on algebraic cycles)",
+    "year": "",
+    "n_paragraphs": 24,
+    "n_pages": 21,
+    "page_min": 59,
+    "page_max": 907,
+    "sections_top5": [
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "2.16",
+        "title": "Les motifs - ou le coeur dans le coeur . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Weil",
+        "count": 12
+      },
+      {
+        "name": "Hodge",
+        "count": 12
+      },
+      {
+        "name": "Deligne",
+        "count": 12
+      },
+      {
+        "name": "Serre",
+        "count": 5
+      },
+      {
+        "name": "Mebkhout",
+        "count": 4
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1968",
+        "count": 4
+      },
+      {
+        "year": "1963",
+        "count": 4
+      },
+      {
+        "year": "1970",
+        "count": 3
+      },
+      {
+        "year": "1967",
+        "count": 3
+      },
+      {
+        "year": "1969",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 294,
+        "quote": "ma vie. Dans les années intenses qui ont suivi, le monde des mathématiciens, avec ceux que j’y avais aimés, et cela même qui m’avait le plus fasciné dans la mathématique elle-même, sont devenus très lointains - comme noyés dans les brumes du souvenir d’un autre \"moi-même\", qui serait mort depuis des ages. . . Mais aussi bien avant cet épisode, que dans les années qui ont suivi ce premier grand tournant, je savais que celui qui avait été (un peu15 (*)) mon élève et (beaucoup) un confident et un ami, n’avait qu’à suivre l’élan spontané en lui d’un enfant qui joue et qui veut connaître, pour déco…"
+      },
+      {
+        "page": 874,
+        "quote": "t-il semblé) le formalisme géométrico-algébrique que j’avais développé dans les années soixante. De ce point de vue donc, j’estime qu’il a fait un travail utile et en tous points honorable, et la \"surprise\" dont je parlais tantôt a été bel et bien \"une bonne surprise\". Ce travail a consisté, très exactement, à mettre sous forme \"canonique\" et publiable tel quel (suivant les cri- tères rigoristes qui étaient encore les miens à l’époque) un ensemble d’idées, d’énoncés et de démonstrations, qui avaient été fournis par moi. Faire un tel travail d’exposition fait partie du métier de mathématicien, …"
+      }
+    ]
+  },
+  {
+    "id": "CJ2",
+    "kind": "conjecture",
+    "name_fr": "Groupe de Galois motivique",
+    "name_en": "Motivic Galois group",
+    "year": "",
+    "n_paragraphs": 26,
+    "n_pages": 20,
+    "page_min": 44,
+    "page_max": 905,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 13
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Galois",
+        "count": 22
+      },
+      {
+        "name": "Deligne",
+        "count": 16
+      },
+      {
+        "name": "Serre",
+        "count": 8
+      },
+      {
+        "name": "Grothendieck",
+        "count": 5
+      },
+      {
+        "name": "Hodge",
+        "count": 3
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 6
+      },
+      {
+        "year": "1982",
+        "count": 4
+      },
+      {
+        "year": "1963",
+        "count": 4
+      },
+      {
+        "year": "1968",
+        "count": 3
+      },
+      {
+        "year": "1979",
+        "count": 3
+      }
+    ],
+    "quotes": [
+      {
+        "page": 266,
+        "quote": "(et tout à fait fascinant !), pour quelqu’un dans le coup14 (*), d’expliciter entièrement. J’ai d’ailleurs été à deux doigts de le faire, peu avant le moment où j’ai \"quitté les maths\". Par certains côtés, la situation ressemble à celle des \"infiniment petits\" à l’époque héroïque du calcul dif- férentiel et intégral, à deux différences près cependant. Tout d’abord, nous disposons aujourd’hui d’une ex- périence dans l’édification de théories mathématiques sophistiquées, et d’un bagage conceptuel efficace, qui manquaient à nos prédécesseurs. Et ensuite, malgré ces moyens dont nous disposons et d…"
+      },
+      {
+        "page": 724,
+        "quote": "Note 170(i) (28 février) J’en arrive à la troisième des \"quatre opérations\" autour de mon oeuvre mathéma- tique (en attendant la quatrième dans la note suivante, escamotant l’oeuvre de Zoghman Mebkhout). III L’opération \"Dualité - Cristaux\" (ou : \"Les Beaux Restes. . . \"). Tel que je vois les choses à présent, il s’agit grosso-modo d’un partage de la partie de mon oeuvre concer- nant la cohomologie qui n’avait pas été encore appropriée (de facto, ou symboliquement) par P. Deligne 541 (*). Celui-ci visiblement s’est réservé la part du lion, avec les motifs et la cohomologie étale, et plus spéci…"
+      }
+    ]
+  },
+  {
+    "id": "CJ3",
+    "kind": "conjecture",
+    "name_fr": "Conjectures sur les motifs (Hodge / Tate / De Rham)",
+    "name_en": "Motivic conjectures (Hodge / Tate / De Rham)",
+    "year": "",
+    "n_paragraphs": 11,
+    "n_pages": 10,
+    "page_min": 103,
+    "page_max": 905,
+    "sections_top5": [
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "3.14",
+        "title": "Trois pieds dans un plat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "18.4",
+        "title": "La danse macabre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Hodge",
+        "count": 9
+      },
+      {
+        "name": "Deligne",
+        "count": 5
+      },
+      {
+        "name": "Tate",
+        "count": 5
+      },
+      {
+        "name": "Galois",
+        "count": 3
+      },
+      {
+        "name": "Grothendieck",
+        "count": 2
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1964",
+        "count": 3
+      },
+      {
+        "year": "1969",
+        "count": 2
+      },
+      {
+        "year": "1970",
+        "count": 2
+      },
+      {
+        "year": "1963",
+        "count": 1
+      },
+      {
+        "year": "1981",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 894,
+        "quote": "18.6. Les chantiers désolés 18.6.1. (1) Ce qui reste en suspens 0 \u0005 p. 1194 Note 176 (25 mars) La nuit dernière, j’ai passé au lit plusieurs heures à me remettre dans le bain du \"yoga des motifs\", au lieu de m’endormir tranquille comme je devrais. Et tantôt encore, au lieu de me remettre à mes notes, j’ai passé encore une heure ou deux à gribouiller des diagrammes d’implications pour les conditions intrinsèques qui me sont connues sur une classe de cohomologie de De Rham (d’une variété projective non singulière sur un corps de car. nulle, disons) pour qu’elle soit \"algébrique\". J’ai trouvé dou…"
+      }
+    ]
+  },
+  {
+    "id": "Y1",
+    "kind": "yoga",
+    "name_fr": "Yoga des motifs",
+    "name_en": "Yoga of motives",
+    "year": "",
+    "n_paragraphs": 46,
+    "n_pages": 37,
+    "page_min": 60,
+    "page_max": 894,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 18
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "18.4",
+        "title": "La danse macabre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 28
+      },
+      {
+        "name": "Hodge",
+        "count": 16
+      },
+      {
+        "name": "Serre",
+        "count": 10
+      },
+      {
+        "name": "Weil",
+        "count": 9
+      },
+      {
+        "name": "Galois",
+        "count": 7
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1963",
+        "count": 8
+      },
+      {
+        "year": "1970",
+        "count": 7
+      },
+      {
+        "year": "1965",
+        "count": 5
+      },
+      {
+        "year": "1968",
+        "count": 5
+      },
+      {
+        "year": "1982",
+        "count": 5
+      }
+    ],
+    "quotes": [
+      {
+        "page": 266,
+        "quote": "(et tout à fait fascinant !), pour quelqu’un dans le coup14 (*), d’expliciter entièrement. J’ai d’ailleurs été à deux doigts de le faire, peu avant le moment où j’ai \"quitté les maths\". Par certains côtés, la situation ressemble à celle des \"infiniment petits\" à l’époque héroïque du calcul dif- férentiel et intégral, à deux différences près cependant. Tout d’abord, nous disposons aujourd’hui d’une ex- périence dans l’édification de théories mathématiques sophistiquées, et d’un bagage conceptuel efficace, qui manquaient à nos prédécesseurs. Et ensuite, malgré ces moyens dont nous disposons et d…"
+      },
+      {
+        "page": 894,
+        "quote": "18.6. Les chantiers désolés 18.6.1. (1) Ce qui reste en suspens 0 \u0005 p. 1194 Note 176 (25 mars) La nuit dernière, j’ai passé au lit plusieurs heures à me remettre dans le bain du \"yoga des motifs\", au lieu de m’endormir tranquille comme je devrais. Et tantôt encore, au lieu de me remettre à mes notes, j’ai passé encore une heure ou deux à gribouiller des diagrammes d’implications pour les conditions intrinsèques qui me sont connues sur une classe de cohomologie de De Rham (d’une variété projective non singulière sur un corps de car. nulle, disons) pour qu’elle soit \"algébrique\". J’ai trouvé dou…"
+      }
+    ]
+  },
+  {
+    "id": "Y2",
+    "kind": "yoga",
+    "name_fr": "Yoga des poids",
+    "name_en": "Yoga of weights",
+    "year": "",
+    "n_paragraphs": 19,
+    "n_pages": 16,
+    "page_min": 267,
+    "page_max": 880,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 8
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "13.3",
+        "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 15
+      },
+      {
+        "name": "Hodge",
+        "count": 11
+      },
+      {
+        "name": "Serre",
+        "count": 9
+      },
+      {
+        "name": "Weil",
+        "count": 7
+      },
+      {
+        "name": "Lefschetz",
+        "count": 5
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 8
+      },
+      {
+        "year": "1968",
+        "count": 7
+      },
+      {
+        "year": "1980",
+        "count": 3
+      },
+      {
+        "year": "1985",
+        "count": 3
+      },
+      {
+        "year": "1982",
+        "count": 3
+      }
+    ],
+    "quotes": [
+      {
+        "page": 298,
+        "quote": "14.2.4. L’éviction \u0005 p. 232 Note 63 (22 avril) Cet article23 (*) est paru dans les Publications Mathématiques en 1968, donc deux ans avant que je quitte le monde des mathématiciens. Son point de départ avait été une conjecture dont j’avais parlé à Deligne, d’une propriété de dégénérescence de suites spectrales qui à ce moment pouvait paraître assez incroyable, et qui devenait plausible néanmoins par voie \"arithmétique\", comme conséquence des conjectures de Weil. Cette motivation avait par elle-même un grand intérêt, car elle montrait tout le parti qu’on pouvait tirer d’un \"yoga des poids\" cont…"
+      },
+      {
+        "page": 804,
+        "quote": "apparaissait que cette fameuse \"bidualité de Verdier\" pour complexes de faisceaux de C-vectoriels analytique- \u0005 p. 1050 ment ou algébriquement constructibles, avait été copiée purement et simplement sur le premier exposé de SGA 5 (celui-là même auquel il est référé dans un volume au nom étrange \"SGA 4 21 \" par : \"divers compléments sont donnés dans SGA 5 I\"763 (*) !). Dans ce même étrange volume, dont l’auteur se plaît à s’exprimer avec un superbe dédain au sujet des volumes-satellites SGA 4 et SGA 5 qui l’entourent, il a pu voir un exposé sur la classe de cohomologie associée à un cycle, dont…"
+      }
+    ]
+  },
+  {
+    "id": "Y3",
+    "kind": "yoga",
+    "name_fr": "Yoga des six opérations",
+    "name_en": "Yoga of six operations",
+    "year": "",
+    "n_paragraphs": 6,
+    "n_pages": 6,
+    "page_min": 387,
+    "page_max": 903,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Mebkhout",
+        "count": 3
+      },
+      {
+        "name": "Deligne",
+        "count": 1
+      },
+      {
+        "name": "Hodge",
+        "count": 1
+      },
+      {
+        "name": "Hartshorne",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1963",
+        "count": 2
+      },
+      {
+        "year": "1978",
+        "count": 1
+      },
+      {
+        "year": "1981",
+        "count": 1
+      },
+      {
+        "year": "1982",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 799,
+        "quote": "(*) Cette idée des \"types de coefficients\" divers, dont chacun se présentait à moi comme une incarnation particulière du forma- lisme des six opérations (et de bidualité), cernant de plus ou moins près le \"type de coefficients\" le plus fin de tous, le type \"absolu\", ou \"universel\", ou \"motif\" - cette idée a été peut-être la principale idée force qui m’a guidée tout au long des années soixante, et surtout à partir de 1963, dans le développement de ma vision cohomologique des variétés algébriques et autres. La force de cette idée en moi est clairement visible dès la toute première note que je co…"
+      },
+      {
+        "page": 794,
+        "quote": "Note 171(xii) (5 mai)736 (*) Mebkhout m’a dit qu’avant que je lui en parle lors de notre rencontre il y a deux ans737 (**), il n’avait jamais entendu encore prononcer le mots \"six opérations\" - il se demandait bien de quelles \"opérations\" je voulais parler ! Visiblement, il n’avait jamais eu idée (pas plus que qui que ce soit d’autre, semble-t-il, hors moi) de passer en revue les ingrédients principaux d’un certain formalisme cohomologique fort simple, constater qu’il y avait six foncteurs ou bifoncteurs fondamentaux, groupés en trois paires de foncteurs adjoints, avec telles flèches et compat…"
+      }
+    ]
+  },
+  {
+    "id": "Y4",
+    "kind": "yoga",
+    "name_fr": "Yoga de Galois–Teichmüller",
+    "name_en": "Yoga of Galois–Teichmüller",
+    "year": "",
+    "n_paragraphs": 4,
+    "n_pages": 4,
+    "page_min": 44,
+    "page_max": 872,
+    "sections_top5": [
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "16.1",
+        "title": "X Le Fourgon Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Galois",
+        "count": 3
+      },
+      {
+        "name": "Teichmüller",
+        "count": 2
+      },
+      {
+        "name": "Deligne",
+        "count": 2
+      },
+      {
+        "name": "Riemann",
+        "count": 1
+      },
+      {
+        "name": "Hodge",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1955",
+        "count": 2
+      },
+      {
+        "year": "1972",
+        "count": 2
+      },
+      {
+        "year": "1970",
+        "count": 1
+      },
+      {
+        "year": "1953",
+        "count": 1
+      },
+      {
+        "year": "1950",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 872,
+        "quote": "\u0005 p. 1159 Note 1762 Comme les bonnes surprises ne viennent jamais seules, le lendemain du jour où j’ai pris connais- sance de l’article cité de Langlands, j’ai eu l’occasion aussi de parcourir le volume de Neantro Saavedra Rivano (auquel Langlands réfère abondamment), ayant nom \"Catégories tannakiennes\" (Lecture Notes in Mathematics 265, 1972). Parmi les neuf élèves (hommes) que j’ai eus avant mon départ, Saavedra avait été le seul dont à aucun moment je n’avais plus eu écho, et de ce fait, pas d’écho non plus qui m’aurait indiqué qu’il aurait tant soit peu pris la \"couleur\" ou \"l’odeur\" d’un …"
+      },
+      {
+        "page": 400,
+        "quote": "un an, pendant lesquels Yves s’est mis au courant (et m’a mis au courant dans la foulée) des théorèmes-clefs de la théorie des surfaces, tout en poussant sur les parties \"fondements\" de son travail. Les résultats connus rendaient la conjecture plutôt plausible, mais visiblement étaient loin du compte - alors que la conjecture im- pliquait des résultats vaches de Baer et d’ Epstein, et d’autres choses encore qui avaient des aspects insolites, voir suspects. Il est arrivé finalement à prouver la conjecture clef en été 1975. Elle équivaut, essentiellement, à une description algébrique complète, e…"
+      }
+    ]
+  },
+  {
+    "id": "Y5",
+    "kind": "yoga",
+    "name_fr": "Yoga Riemann–Roch–Grothendieck",
+    "name_en": "Yoga of Riemann–Roch–Grothendieck",
+    "year": "",
+    "n_paragraphs": 2,
+    "n_pages": 2,
+    "page_min": 44,
+    "page_max": 387,
+    "sections_top5": [
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Riemann",
+        "count": 2
+      },
+      {
+        "name": "Galois",
+        "count": 1
+      },
+      {
+        "name": "Hodge",
+        "count": 1
+      },
+      {
+        "name": "Teichmüller",
+        "count": 1
+      },
+      {
+        "name": "Grothendieck",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1955",
+        "count": 2
+      },
+      {
+        "year": "1970",
+        "count": 1
+      },
+      {
+        "year": "1953",
+        "count": 1
+      },
+      {
+        "year": "1950",
+        "count": 1
+      },
+      {
+        "year": "1965",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 44,
+        "quote": "2.8. La vision - ou douze thèmes pour une harmonie Peut-être peut-on dire que la \"grande idée\" est le point de vue qui, non seulement se révèle nouveau et fé- cond, mais qui introduit dans la science un thème nouveau et vaste qui l’incarne. Et toute science, quand nous l’entendons non comme un instrument de pouvoir et de domination, mais comme aventure de connaissance de notre espèce à travers les âges, n’est autre chose que cette harmonie, plus ou moins vaste et plus ou plus riche d’une époque à l’autre, qui se déploie au cours des générations et des siècles, par le délicat contrepoint de tou…"
+      },
+      {
+        "page": 387,
+        "quote": "manifesté, sans jamais faiblir, tout au long des quatre années de contact mathématique constant, entre 1965 et 1969117 (*). Il a donné à la communication mathématique entre nous cette qualité exceptionnelle dont j’ai parlé, et que je n’ai connue avec d’autres amis mathématiciens qu’en de rares instants. C’est cette perception de l’essentiel, et cet intérêt passionné qu’elle stimulait en lui, qui lui ont permis d’apprendre comme en jouant tout ce que je pouvais lui apprendre : aussi bien les moyens techniques (technique des schémas à brin de zinc, yoga Riemann-Roch et intersections, formalisme …"
+      }
+    ]
+  },
+  {
+    "id": "Y6",
+    "kind": "yoga",
+    "name_fr": "Yoga de descente / cohomologique",
+    "name_en": "Yoga of descent / cohomological yoga",
+    "year": "",
+    "n_paragraphs": 3,
+    "n_pages": 3,
+    "page_min": 278,
+    "page_max": 770,
+    "sections_top5": [
+      {
+        "number": "13.3",
+        "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Serre",
+        "count": 2
+      },
+      {
+        "name": "Deligne",
+        "count": 2
+      },
+      {
+        "name": "Weil",
+        "count": 2
+      },
+      {
+        "name": "Hodge",
+        "count": 1
+      },
+      {
+        "name": "Grothendieck",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 2
+      },
+      {
+        "year": "1980",
+        "count": 2
+      },
+      {
+        "year": "1974",
+        "count": 1
+      },
+      {
+        "year": "1985",
+        "count": 1
+      },
+      {
+        "year": "1963",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 538,
+        "quote": "à l’encontre d’une certaine réticence, comme si par cette \"digression\" je m’éloignais de mon principal pro- pos. Pourtant, je me rends compte après-coup qu’il n’en est rien. Sans doute, l’image d’une personne et d’un tempérament qui ressort spontanément de la description de situations concrètes dans lesquelles elle se trouve impliquée, est plus vivante et plus convaincante qu’une énumération de \"traits\", qui seraient censés les cer- ner. Plutôt que de m’y lancer, je préfère noter une autre association encore, et m’engager dans -une autre digression, en comparant la relation examinée ici à cell…"
+      },
+      {
+        "page": 770,
+        "quote": "la réplique, dans une conversation qui restait platonique), site qui m’apparaît comme fortement redondant, pourquoi ne pas travailler avec le site cristallin, qui a fait ses preuves (même s’il a été oublié, semblerait-il, avec un ensemble touchant, par ceux qui furent mes élèves. . . ) ? Et ceci d’autant plus qu’il était bien clair pour moi, dès l’année 1966 où j’ai dégagé les idées de démarrage du yoga cristallin, que les futurs \"coefficients de De Rham\" devaient s’exprimer justement en termes cristallins ! Cela m’amène donc à sortir de mes fonds de tiroir une photo qui a eu le temps d’amasse…"
+      }
+    ]
+  },
+  {
+    "id": "Y7",
+    "kind": "yoga",
+    "name_fr": "Yoga grothendieckien de dualité",
+    "name_en": "Grothendieck's duality yoga",
+    "year": "",
+    "n_paragraphs": 9,
+    "n_pages": 9,
+    "page_min": 45,
+    "page_max": 749,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.8",
+        "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 7
+      },
+      {
+        "name": "Verdier",
+        "count": 7
+      },
+      {
+        "name": "Mebkhout",
+        "count": 5
+      },
+      {
+        "name": "Hartshorne",
+        "count": 2
+      },
+      {
+        "name": "Weil",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1976",
+        "count": 6
+      },
+      {
+        "year": "1963",
+        "count": 4
+      },
+      {
+        "year": "1982",
+        "count": 2
+      },
+      {
+        "year": "1973",
+        "count": 2
+      },
+      {
+        "year": "1977",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      },
+      {
+        "page": 749,
+        "quote": "(*) (14 et 26 mai) A part les participants déjà nommés, j’ai eu connaissance nommément de la participation de Brylinski, Mal- grange et Laumon. Tous les trois étaient parfaitement au courant des travaux de Mebkhout, qui avait eu l’occasion d’informer chacun de façon circonstanciée, en dehors même de la conférence qu’il avait donnée au Colloque. Cela n’a pas empêché Bry- linski et Malgrange, dans leur article paru dans les Actes, qui utilise de façon essentielle les idées de Mebkhout et le théorème du bon Dieu, d’escamoter aussi bien le rôle crucial joué par l’apparition de ces idées nouvelles …"
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "kind": "program",
+    "name_fr": "EGA — Éléments de Géométrie Algébrique",
+    "name_en": "EGA — Elements of Algebraic Geometry",
+    "year": "",
+    "n_paragraphs": 26,
+    "n_pages": 25,
+    "page_min": 51,
+    "page_max": 884,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "18.1",
+        "title": "L’ Eloge Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.4",
+        "title": "La danse macabre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 13
+      },
+      {
+        "name": "Verdier",
+        "count": 7
+      },
+      {
+        "name": "Dieudonné",
+        "count": 6
+      },
+      {
+        "name": "Hodge",
+        "count": 3
+      },
+      {
+        "name": "Grothendieck",
+        "count": 3
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 6
+      },
+      {
+        "year": "1963",
+        "count": 5
+      },
+      {
+        "year": "1976",
+        "count": 4
+      },
+      {
+        "year": "1981",
+        "count": 3
+      },
+      {
+        "year": "1958",
+        "count": 3
+      }
+    ],
+    "quotes": [
+      {
+        "page": 364,
+        "quote": "D’autre part, à l’exception de Berthelot qui m’a envoyé de nombreux tirages à part, et de Deligne qui m’en a envoyé quatre (sur une cinquantaine de publications) et un d’ Illusie, je n’ai reçu de tirages à part d’aucun de mes anciens élèves. Cela en dit long sur l’ambivalence dans leur relation à moi. Envoyer des tirages à \u0005 p. 341 part, alors même qu’il était douteux si j’en ferais jamais usage dans mes travaux78 (*), aurait été la façon la p. 341 plus évidente de faire connaître à celui qui leur avait appris leur métier, que ce métier entre leurs mains ne restait pas inerte, qu’il était viva…"
+      },
+      {
+        "page": 804,
+        "quote": "apparaissait que cette fameuse \"bidualité de Verdier\" pour complexes de faisceaux de C-vectoriels analytique- \u0005 p. 1050 ment ou algébriquement constructibles, avait été copiée purement et simplement sur le premier exposé de SGA 5 (celui-là même auquel il est référé dans un volume au nom étrange \"SGA 4 21 \" par : \"divers compléments sont donnés dans SGA 5 I\"763 (*) !). Dans ce même étrange volume, dont l’auteur se plaît à s’exprimer avec un superbe dédain au sujet des volumes-satellites SGA 4 et SGA 5 qui l’entourent, il a pu voir un exposé sur la classe de cohomologie associée à un cycle, dont…"
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "program",
+    "name_fr": "SGA — Séminaires de Géométrie Algébrique",
+    "name_en": "SGA — Seminars on Algebraic Geometry",
+    "year": "",
+    "n_paragraphs": 287,
+    "n_pages": 180,
+    "page_min": 104,
+    "page_max": 922,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 156
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 33
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 22
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 16
+      },
+      {
+        "number": "15.2",
+        "title": "VIlI L’ Elève - alias le Patron . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 9
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 173
+      },
+      {
+        "name": "Verdier",
+        "count": 96
+      },
+      {
+        "name": "Lefschetz",
+        "count": 47
+      },
+      {
+        "name": "Grothendieck",
+        "count": 40
+      },
+      {
+        "name": "Mebkhout",
+        "count": 36
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1977",
+        "count": 38
+      },
+      {
+        "year": "1963",
+        "count": 36
+      },
+      {
+        "year": "1965",
+        "count": 31
+      },
+      {
+        "year": "1976",
+        "count": 30
+      },
+      {
+        "year": "1970",
+        "count": 28
+      }
+    ],
+    "quotes": [
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      },
+      {
+        "page": 716,
+        "quote": "qu’il faut le faire ! Non pas par quelque austère \"obligation\" ou devoir qu’on s’imposerait, mais parce qu’on ne peut (ou du moins, que moi, je ne peux) en faire l’économie, si je veux établir un contact intime avec la chose sondée, y \"pénétrer\". C’est par ce travail-là, en se \"frottant\" aux choses qu’on veut connaître, à longueur de jours, de semaines voire d’années, qu’on les \"connaît\" en effet - et c’est de cette connaissance seulement, fruit d’un travail souvent ardu et qui ne paye pas de mine, que parfois autre chose jaillit, cette \"étincelle\" dont je parlais avant-hier, qui soudain renou…"
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "program",
+    "name_fr": "FGA — Fondements de la Géométrie Algébrique",
+    "name_en": "FGA — Foundations of Algebraic Geometry",
+    "year": "",
+    "n_paragraphs": 3,
+    "n_pages": 3,
+    "page_min": 114,
+    "page_max": 690,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "4.1",
+        "title": "(I) Le trèfle à cinq feuilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 1
+      },
+      {
+        "name": "Verdier",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1962",
+        "count": 3
+      },
+      {
+        "year": "1950",
+        "count": 2
+      },
+      {
+        "year": "1955",
+        "count": 1
+      },
+      {
+        "year": "1970",
+        "count": 1
+      },
+      {
+        "year": "1969",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 690,
+        "quote": "et en style plus canonique) de la série EGA (\"Eléments de Géométrie Algébrique\") 470 (***). Ces séminaires se déroulaient au \"Bois Marie\", lieudit (à Bures sur Yvette) où est implanté l’ IHES depuis 1962. A vrai dire, les deux premiers séminaires (entre 1950 et 1962) se sont poursuivis dans un local de fortune à Paris (à l’ Institut Thiers), devant un auditoire qui ne devait guère dépasser une dizaine de personnes, et devant lesquels je faisais rigoureusement \"cavalier seul\". Le sigle SGA date de ces années, où il n’était pas encore question de \"Bois Marie\". J’ai rajouté ultérieurement cette j…"
+      },
+      {
+        "page": 114,
+        "quote": "4.1.4. 4. Un voyage à la poursuite des choses évidentes Il me faudrait encore dire quelques mots plus circonstanciés sur ce voyage entrepris depuis un peu plus d’un an, les Réflexions Mathématiques. Je m’explique de façon assez détaillée, dans les huit premières sections de Récoltes et Semailles (i.e. dans les parties I et II de la réflexion), au sujet de l’esprit dans lequel j’entreprends ce voyage, et qui, je pense, est apparent dès à présent dans le présent premier volume, comme aussi dans celui qui lui fait suite (l’Histoire de Modèles, qui est le volume 1 de la Poursuite des Champs), en c…"
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "kind": "program",
+    "name_fr": "Esquisse d'un Programme",
+    "name_en": "Esquisse d'un Programme",
+    "year": "",
+    "n_paragraphs": 27,
+    "n_pages": 25,
+    "page_min": 45,
+    "page_max": 901,
+    "sections_top5": [
+      {
+        "number": "4.1",
+        "title": "(I) Le trèfle à cinq feuilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "13.3",
+        "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "16.1",
+        "title": "X Le Fourgon Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Galois",
+        "count": 6
+      },
+      {
+        "name": "Deligne",
+        "count": 5
+      },
+      {
+        "name": "Teichmüller",
+        "count": 3
+      },
+      {
+        "name": "Hironaka",
+        "count": 1
+      },
+      {
+        "name": "Mebkhout",
+        "count": 1
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 13
+      },
+      {
+        "year": "1981",
+        "count": 5
+      },
+      {
+        "year": "1972",
+        "count": 4
+      },
+      {
+        "year": "1955",
+        "count": 4
+      },
+      {
+        "year": "1976",
+        "count": 4
+      }
+    ],
+    "quotes": [
+      {
+        "page": 364,
+        "quote": "D’autre part, à l’exception de Berthelot qui m’a envoyé de nombreux tirages à part, et de Deligne qui m’en a envoyé quatre (sur une cinquantaine de publications) et un d’ Illusie, je n’ai reçu de tirages à part d’aucun de mes anciens élèves. Cela en dit long sur l’ambivalence dans leur relation à moi. Envoyer des tirages à \u0005 p. 341 part, alors même qu’il était douteux si j’en ferais jamais usage dans mes travaux78 (*), aurait été la façon la p. 341 plus évidente de faire connaître à celui qui leur avait appris leur métier, que ce métier entre leurs mains ne restait pas inerte, qu’il était viva…"
+      },
+      {
+        "page": 550,
+        "quote": "conjectural encore, me paraît comme l’âme, ou tout au moins comme une partie névralgique entre toutes, de cette science nouvelle, si vaste que jusqu’à aujourd’hui je n’avais pas songé encore à lui donner un nom. On pourrait l’appeler, peut-être, la géométrie arithmétique, suggérant par ce nom l’image d’une \"géométrie\" que l’on développerait \"au dessus de la base absolue\" Spec Z, et qui admet des \"spécialisations\" aussi bien en les \"géométries algébriques\" traditionnelles des différentes caractéristiques, qu’en des notions géométriques \"transcendantes\" (au dessus des corps de base R, C ou Q` . …"
+      }
+    ]
+  },
+  {
+    "id": "P5",
+    "kind": "program",
+    "name_fr": "À la Poursuite des Champs",
+    "name_en": "Pursuing Stacks",
+    "year": "",
+    "n_paragraphs": 37,
+    "n_pages": 36,
+    "page_min": 75,
+    "page_max": 918,
+    "sections_top5": [
+      {
+        "number": "4.1",
+        "title": "(I) Le trèfle à cinq feuilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "11.5",
+        "title": "(50) Le poids d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 11
+      },
+      {
+        "name": "Verdier",
+        "count": 7
+      },
+      {
+        "name": "Giraud",
+        "count": 4
+      },
+      {
+        "name": "Serre",
+        "count": 4
+      },
+      {
+        "name": "Cartan",
+        "count": 3
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 13
+      },
+      {
+        "year": "1983",
+        "count": 6
+      },
+      {
+        "year": "1955",
+        "count": 5
+      },
+      {
+        "year": "1974",
+        "count": 4
+      },
+      {
+        "year": "1975",
+        "count": 4
+      }
+    ],
+    "quotes": [
+      {
+        "page": 168,
+        "quote": "1 (18) Je crois que ce manque de discernement ne provenait pas d’une négligence de ma part en ces deux occasions, mais plutôt d’un manque de maturité, d’une ignorance. Ce n’est qu’une dizaine d’années plus tard que j’ai commencé à prêter attention aux mécanismes de blocage, aussi bien dans ma propre personne que dans mes proches ou chez des élèves, et à mesurer le rôle immense qu’ils jouent dans la vie de chacun, et pas seulement à l’école ou à l’université. Bien sûr, je regrette de n’avoir pas eu en ces deux occasions le discernement d’une maturité plus grande, mais non pas d’avoir exprimé cl…"
+      },
+      {
+        "page": 894,
+        "quote": "18.6. Les chantiers désolés 18.6.1. (1) Ce qui reste en suspens 0 \u0005 p. 1194 Note 176 (25 mars) La nuit dernière, j’ai passé au lit plusieurs heures à me remettre dans le bain du \"yoga des motifs\", au lieu de m’endormir tranquille comme je devrais. Et tantôt encore, au lieu de me remettre à mes notes, j’ai passé encore une heure ou deux à gribouiller des diagrammes d’implications pour les conditions intrinsèques qui me sont connues sur une classe de cohomologie de De Rham (d’une variété projective non singulière sur un corps de car. nulle, disons) pour qu’elle soit \"algébrique\". J’ai trouvé dou…"
+      }
+    ]
+  },
+  {
+    "id": "P6",
+    "kind": "program",
+    "name_fr": "Tôhoku — Sur quelques points d'algèbre homologique",
+    "name_en": "Tôhoku — Some Aspects of Homological Algebra",
+    "year": "",
+    "n_paragraphs": 33,
+    "n_pages": 28,
+    "page_min": 56,
+    "page_max": 900,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 14
+      },
+      {
+        "number": "15.2",
+        "title": "VIlI L’ Elève - alias le Patron . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "2.14",
+        "title": "Mutation de la notion d’espace - ou le souffle et la foi . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Verdier",
+        "count": 19
+      },
+      {
+        "name": "Deligne",
+        "count": 13
+      },
+      {
+        "name": "Mebkhout",
+        "count": 7
+      },
+      {
+        "name": "Lefschetz",
+        "count": 5
+      },
+      {
+        "name": "Grothendieck",
+        "count": 5
+      }
+    ],
+    "years_top5": [
+      {
+        "year": "1970",
+        "count": 11
+      },
+      {
+        "year": "1955",
+        "count": 10
+      },
+      {
+        "year": "1967",
+        "count": 8
+      },
+      {
+        "year": "1963",
+        "count": 6
+      },
+      {
+        "year": "1976",
+        "count": 6
+      }
+    ],
+    "quotes": [
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      },
+      {
+        "page": 298,
+        "quote": "14.2.4. L’éviction \u0005 p. 232 Note 63 (22 avril) Cet article23 (*) est paru dans les Publications Mathématiques en 1968, donc deux ans avant que je quitte le monde des mathématiciens. Son point de départ avait été une conjecture dont j’avais parlé à Deligne, d’une propriété de dégénérescence de suites spectrales qui à ce moment pouvait paraître assez incroyable, et qui devenait plausible néanmoins par voie \"arithmétique\", comme conséquence des conjectures de Weil. Cette motivation avait par elle-même un grand intérêt, car elle montrait tout le parti qu’on pouvait tirer d’un \"yoga des poids\" cont…"
+      }
+    ]
+  }
+]

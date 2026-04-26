@@ -1,0 +1,2593 @@
+[
+  {
+    "kind": "preamble",
+    "number": "0",
+    "title": "Présentation des Thèmes ou PRELUDE EN QUATRE MOUVEMENTS",
+    "start_page": 23,
+    "children": [
+      {
+        "kind": "chapter",
+        "number": "1",
+        "title": "En Guise d’Avant-propos",
+        "start_page": 27,
+        "children": []
+      },
+      {
+        "kind": "chapter",
+        "number": "2",
+        "title": "Promenade à travers une oeuvre ou l’ Enfant et la Mère",
+        "start_page": 31,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "2.1",
+            "title": "La magie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 31,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.2",
+            "title": "L’importance d’être seul . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 34,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.3",
+            "title": "L’aventure intérieure - ou mythe et témoignage . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 36,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.4",
+            "title": "Le tableau de moeurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 37,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.5",
+            "title": "Les héritiers et le bâtisseur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 38,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.6",
+            "title": "Point de vue et vision . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 40,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.7",
+            "title": "La \"grande idée\" - ou les arbres et la forêt . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 42,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.8",
+            "title": "La vision - ou douze thèmes pour une harmonie . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 44,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.9",
+            "title": "Forme et structure - ou la voie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 47,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.10",
+            "title": "La géométrie nouvelle - ou les épousailles du nombre et de la grandeur . . . . . . . . . . . .",
+            "start_page": 48,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.11",
+            "title": "L’éventail magique - ou l’innocence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 50,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.12",
+            "title": "La topologie - ou l’arpentage des brumes . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 52,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.13",
+            "title": "Les topos - ou le lit à deux places . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 54,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.14",
+            "title": "Mutation de la notion d’espace - ou le souffle et la foi . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 56,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.15",
+            "title": "Tous les chevaux du roi. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 58,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.16",
+            "title": "Les motifs - ou le coeur dans le coeur . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 58,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.17",
+            "title": "A la découverte de la Mère - ou les deux versants . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 61,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.18",
+            "title": "L’enfant et la Mère . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 63,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.19",
+            "title": "La mort est mon berceau (ou trois marmots pour un moribond) . . . . . . . . . . . . . . . .",
+            "start_page": 65,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.20",
+            "title": "Coup d’oeil chez les voisins d’en face . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 66,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "2.21",
+            "title": "\"L’unique\" - ou le don de solitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 69,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "3",
+        "title": "U NE LETTRE",
+        "start_page": 73,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "3.1",
+            "title": "La lettre de mille pages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 73,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.2",
+            "title": "Naissance de Récoltes et Semailles (une rétrospective - éclair) . . . . . . . . . . . . . . . .",
+            "start_page": 74,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.3",
+            "title": "Le décès du patron - chantiers à l’abandon . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 76,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.4",
+            "title": "Un vent d’enterrement. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 78,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.5",
+            "title": "Le voyage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 81,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.6",
+            "title": "Le versant d’ombre - ou création et mépris . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 83,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.7",
+            "title": "Le respect et la fortitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 85,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.8",
+            "title": "\"Mes proches\" - ou la connivence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 87,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.9",
+            "title": "Le dépouillement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 90,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.10",
+            "title": "Quatre vagues dans un mouvement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 92,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.11",
+            "title": "Mouvement et structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 95,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.12",
+            "title": "Spontanéité et rigueur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 98,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.13",
+            "title": "Le spectographe à bouteilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 100,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.14",
+            "title": "Trois pieds dans un plat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 101,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.15",
+            "title": "La gangrène - ou l’esprit du temps (1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 104,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "3.16",
+            "title": "Amende honorable - ou l’esprit du temps (2) . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 105,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "4",
+        "title": "Introduction",
+        "start_page": 109,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "4.1",
+            "title": "(I) Le trèfle à cinq feuilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 109,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "4.1.1",
+                "title": "1. Rêve et accomplissement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 109,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.1.2",
+                "title": "2. L’esprit d’un voyage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 111,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.1.3",
+                "title": "3. Boussole et bagages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 113,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.1.4",
+                "title": "4. Un voyage à la poursuite des choses évidentes . . . . . . . . . . . . . . . . . . .",
+                "start_page": 114,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.1.5",
+                "title": "5. Une dette bienvenue . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 115,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "4.2",
+            "title": "(II) Un acte de respect . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 116,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "4.2.1",
+                "title": "6. L’ Enterrement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 116,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.2.2",
+                "title": "7. L’ Ordonnancement des Obsèques . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 118,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.2.3",
+                "title": "8. La fin d’un secret . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 119,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.2.4",
+                "title": "9. La scène et les Acteurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 120,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "4.2.5",
+                "title": "10. Un acte de respect . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 121,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "part",
+    "number": "I",
+    "title": "Première partie : FATUITE ET RENOUVELLEMENT",
+    "start_page": 123,
+    "children": [
+      {
+        "kind": "chapter",
+        "number": "5",
+        "title": "Travail et découverte",
+        "start_page": 127,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "5.1",
+            "title": "(1) l’enfant et le Bon Dieu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 127,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "5.2",
+            "title": "(2) Erreur et découverte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 128,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "5.3",
+            "title": "(3) Les inavouables labeurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 129,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "5.4",
+            "title": "(4) Infaillibilité (des autres) et mépris (de soi) . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 131,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "6",
+        "title": "Le rêve et le Rêveur",
+        "start_page": 133,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "6.1",
+            "title": "(5) Le rêve interdit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 133,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.2",
+            "title": "(6) Le Rêveur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 135,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.3",
+            "title": "(7) L’héritage de Galois . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 137,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.4",
+            "title": "(8) Rêve et démonstration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 138,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.5",
+            "title": "(9) L’étranger bienvenu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 139,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.6",
+            "title": "(10) La \"Communauté mathématique\" : fiction et réalité . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 142,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.7",
+            "title": "(11) Rencontre avec Claude Chevalley, ou : liberté et bons sentiments . . . . . . . . . . . .",
+            "start_page": 143,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.8",
+            "title": "(12) Le mérite et le mépris . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 145,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.9",
+            "title": "(13) force et épaisseur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 147,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.10",
+            "title": "(14) Naissance de la crainte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 150,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "6.11",
+            "title": "(15) Récoltes et semailles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 152,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "7",
+        "title": "Le double visage",
+        "start_page": 153,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "7.1",
+            "title": "(16) Marais et premiers rangs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 153,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.2",
+            "title": "(17) Terry Mirkil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 154,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.3",
+            "title": "(18) Vingt ans de fatuité, ou : l’ami infatigable . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 155,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.4",
+            "title": "(19) Le monde sans amour . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 156,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.5",
+            "title": "(20) Un monde sans conflit ? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 158,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.6",
+            "title": "(21) Un secret de Polichinelle bien gardé . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 160,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.7",
+            "title": "(22) Bourbaki, ou ma grande chance - et son revers . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 161,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.8",
+            "title": "(23) De Profundis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 163,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "7.9",
+            "title": "(24) Mes adieux, ou : les étrangers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 163,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "8",
+        "title": "Maître et élèves",
+        "start_page": 167,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "8.1",
+            "title": "(25) L’élève et le programme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 167,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.2",
+            "title": "(26) Rigueur et rigueur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 169,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.3",
+            "title": "(27) la bavure - ou vingt ans après . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 172,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.4",
+            "title": "(28) La récolte inachevée . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 173,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.5",
+            "title": "(29) Le Père ennemi (1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 175,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.6",
+            "title": "(30) Le Père ennemi (2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 178,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.7",
+            "title": "(31) Le pouvoir de décourager . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 179,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "8.8",
+            "title": "(32) L’éthique du mathématicien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 183,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "9",
+        "title": "Récoltes",
+        "start_page": 187,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "9.1",
+            "title": "(33) La note - ou la nouvelle éthique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 187,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.2",
+            "title": "(34) Le limon et la source . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 190,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.3",
+            "title": "(35) Mes passions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 191,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.4",
+            "title": "(36) Désir et méditation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 194,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.5",
+            "title": "(37) L’émerveillement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 197,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.6",
+            "title": "(38) Pulsion de retour et renouvellement . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 199,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.7",
+            "title": "(39) Belle de nuit, belle de jour (ou : les écuries d’ Augias) . . . . . . . . . . . . . . . . . .",
+            "start_page": 201,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.8",
+            "title": "(40) La mathématique sportive . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 202,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "9.9",
+            "title": "(41) Krishnamurti, ou la libération devenue entrave . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 205,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "10",
+        "title": "L’ Enfant s’amuse",
+        "start_page": 209,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "10.1",
+            "title": "(42) L’enfant . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 209,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "10.2",
+            "title": "(43) Le patron trouble-fête - ou la marmite à pression . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 211,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "10.3",
+            "title": "(44) On re-renverse la vapeur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 212,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "10.4",
+            "title": "(45) Le Guru-pas-Guru - ou le cheval à trois pattes . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 214,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "11",
+        "title": "L’aventure solitaire",
+        "start_page": 219,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "11.1",
+            "title": "(46) Le fruit défendu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 219,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "11.2",
+            "title": "(47) L’aventure solitaire . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 221,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "11.3",
+            "title": "(48) Don et accueil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 223,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "11.4",
+            "title": "(49) Constat d’une division . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 224,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "11.5",
+            "title": "(50) Le poids d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 225,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "12",
+        "title": "NOTES pour la première partie de \"RECOLTES ET SEMAILLES\"",
+        "start_page": 231,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "12.1",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 233,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.2",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 234,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.3",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 234,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.4",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 234,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.5",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 235,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.6",
+            "title": "Mes amis de Survivre et Vivre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 235,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.10",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 236,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.7",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 236,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.8",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 236,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.9",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 236,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.11",
+            "title": "Aldo Andreotti, Ionel Bucur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 237,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.12",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 237,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.13",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 238,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.14",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 238,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.15",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 238,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.16",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 239,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.17",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 239,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.18",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 239,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.19",
+            "title": "Jésus et les douze apôtres . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 239,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.20",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 241,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.21",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 241,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.22",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 241,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.23",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 242,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.24",
+            "title": "L’ Enfant et le maître . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 242,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.25",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 242,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.26",
+            "title": "La peur de jouer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 243,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.27",
+            "title": "Les deux frères . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 244,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.28",
+            "title": "Echec d’un enseignement (1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 245,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.29",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 245,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.30",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 246,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.31",
+            "title": "Consensus déontologique - et contrôle de l’information . . . . . . . . . . . . . . . . . . .",
+            "start_page": 246,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.32",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 247,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.33",
+            "title": "Le \"snobisme des jeunes\", ou les défenseurs de la pureté . . . . . . . . . . . . . . . . . . .",
+            "start_page": 247,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.34",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 248,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.35",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 248,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.36",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 248,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.37",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 248,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.38",
+            "title": "Cent fers dans le feu, ou : rien ne sert de sécher ! . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 249,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.39",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 249,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.40",
+            "title": "L’étreinte impuissante . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 249,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.41",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 250,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.42",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 250,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.43",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 251,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.44",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 251,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.45",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 251,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.46",
+            "title": "La visite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 251,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.47",
+            "title": "Krishnamurti, ou la libération devenue entrave . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 252,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.48",
+            "title": "L’arrachement salutaire . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 253,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.49",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 254,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "12.50",
+            "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 254,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "part",
+    "number": "II",
+    "title": "Deuxième partie : L’ENTERREMENT (I) ou la robe de l’Empereur de Chine",
+    "start_page": 255,
+    "children": [
+      {
+        "kind": "chapter",
+        "number": "13",
+        "title": "A) HERITAGE ET HERITIER",
+        "start_page": 259,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "13.1",
+            "title": "I L’élève posthume . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 260,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "13.1.1",
+                "title": "Echec d’un enseignement (2) - ou création et fatuité . . . . . . . . . . . . . . . . .",
+                "start_page": 260,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "13.1.2",
+                "title": "Un sentiment d’injustice et d’impuissance . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 261,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "13.2",
+            "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 262,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "13.2.1",
+                "title": "Mes orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 262,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "13.2.2",
+                "title": "Refus d’un héritage - ou prix d’une contradiction . . . . . . . . . . . . . . . . . . .",
+                "start_page": 271,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "13.3",
+            "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 274,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "13.3.1",
+                "title": "L’instinct et la mode - ou la loi du plus fort . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 274,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "13.3.2",
+                "title": "L’inconnu de service et le théorème du bon Dieu . . . . . . . . . . . . . . . . . . .",
+                "start_page": 276,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "13.3.3",
+                "title": "Poids en conserve et douze ans de secret . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 277,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "13.3.4",
+                "title": "On n’arrête pas le progrès ! . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 278,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "14",
+        "title": "B) PIERRE ET LES MOTIFS",
+        "start_page": 281,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "14.1",
+            "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 282,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "14.1.1",
+                "title": "Souvenir d’un rêve - ou la naissance des motifs. . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 282,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.1.2",
+                "title": "L’enterrement - ou le Nouveau Père . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 287,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.1.3",
+                "title": "Prélude à un massacre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 289,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.1.4",
+                "title": "La nouvelle éthique (2) - ou la foire d’empoigne . . . . . . . . . . . . . . . . . . .",
+                "start_page": 290,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.1.5",
+                "title": "Appropriation et mépris . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 291,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "14.2",
+            "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 292,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "14.2.1",
+                "title": "L’enfant . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 292,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.2",
+                "title": "L’enterrement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 295,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.3",
+                "title": "L’évènement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 297,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.4",
+                "title": "L’éviction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 298,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.5",
+                "title": "L’ascension . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 301,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.6",
+                "title": "L’ambiguïté . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 302,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.7",
+                "title": "Le compère . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 304,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.8",
+                "title": "L’investiture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 305,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.9",
+                "title": "Le noeud . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 305,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.10",
+                "title": "Deux tournants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 307,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.11",
+                "title": "La table rase . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 308,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.12",
+                "title": "L’être à part . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 312,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.13",
+                "title": "Le feu vert . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 314,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.14",
+                "title": "Le renversement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 316,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.15",
+                "title": "La quadrature du cercle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 317,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.16",
+                "title": "Les obsèques . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 318,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.2.17",
+                "title": "Le tombeau . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 320,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "14.3",
+            "title": "VI Le retour des choses - ou l’ Accord Unanime . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 322,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "14.3.1",
+                "title": "Un pied dans le manège . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 322,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.3.2",
+                "title": "Le retour des choses (ou un pied dans le plat) . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 324,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "14.3.3",
+                "title": "L’accord Unanime . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 327,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "15",
+        "title": "C) LE BEAU MONDE",
+        "start_page": 331,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "15.1",
+            "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+            "start_page": 332,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "15.1.1",
+                "title": "L’ Iniquité ou le sens d’un retour . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 332,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.2",
+                "title": "Le colloque . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 335,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.3",
+                "title": "Le prestidigitateur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 336,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.4",
+                "title": "La perversité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 337,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.5",
+                "title": "Pouce ! . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 339,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.6",
+                "title": "La robe de l’empereur de Chine . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 340,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.7",
+                "title": "Rencontres d’outre-tombe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 341,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.8",
+                "title": "La victime - ou les deux silences . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 344,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.10",
+                "title": "Mes amis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 349,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.9",
+                "title": "Le Patron . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 349,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.1.11",
+                "title": "Le pavé et le beau monde (ou : vessies et lanternes. . . ) . . . . . . . . . . . . . . . .",
+                "start_page": 350,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "15.2",
+            "title": "VIlI L’ Elève - alias le Patron . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 351,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "15.2.1",
+                "title": "Thèse à crédit et assurance tous risques . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 351,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.2.2",
+                "title": "Les bonnes références . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 357,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.2.3",
+                "title": "La plaisanterie ou les \"complexes poids\" . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 359,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "15.3",
+            "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 361,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "15.3.1",
+                "title": "Le silence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 361,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.2",
+                "title": "La solidarité . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 365,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.3",
+                "title": "La mystification . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 369,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.4",
+                "title": "Le défunt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 370,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.5",
+                "title": "Le massacre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 373,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.6",
+                "title": "La dépouille . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 383,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.7",
+                "title": ". . . et le corps . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 385,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.8",
+                "title": "L’héritier . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 386,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.9",
+                "title": "Les cohéritiers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 390,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "15.3.10",
+                "title": ". . . et la tronçonneuse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 395,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "16",
+        "title": "D) LES ENTERRES",
+        "start_page": 397,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "16.1",
+            "title": "X Le Fourgon Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 397,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "16.1.1",
+                "title": "Cercueil 1 - ou les D-Modules reconnaissants . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 397,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "16.1.2",
+                "title": "Cercueil 2 - ou les découpes tronçonnées . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 399,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "16.1.3",
+                "title": "Cercueil 3 - ou les jacobiennes un peu trop relatives . . . . . . . . . . . . . . . . . .",
+                "start_page": 401,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "16.1.4",
+                "title": "Cercueil 4 - ou les topos sans fleurs ni couronnes . . . . . . . . . . . . . . . . . . .",
+                "start_page": 405,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "16.1.5",
+                "title": "Le Fossoyeur - ou la Congrégation toute entière . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 408,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "part",
+    "number": "III",
+    "title": "Troisième partie : L’ENTERREMENT (II) ou la Clef du Yin et du Yang",
+    "start_page": 413,
+    "children": [
+      {
+        "kind": "chapter",
+        "number": "17",
+        "title": "Le défunt (toujours pas décédé. . . )",
+        "start_page": 415,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "17.1",
+            "title": "L’incident - ou le corps et l’esprit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 415,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "17.2",
+            "title": "Le piège -ou facilité et épuisement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 420,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "17.3",
+            "title": "Un adieu à Claude Chevalley . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 422,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "17.4",
+            "title": "La surface et la profondeur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 424,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "17.5",
+            "title": "Eloge de l’écriture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 427,
+            "children": []
+          },
+          {
+            "kind": "subsection",
+            "number": "17.6",
+            "title": "L’enfant et la mer - ou foi et doute . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 429,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "chapter",
+        "number": "18",
+        "title": "XII La Cérémonie Funèbre",
+        "start_page": 433,
+        "children": [
+          {
+            "kind": "subsection",
+            "number": "18.1",
+            "title": "L’ Eloge Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 436,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "18.1.1",
+                "title": "(1) Les compliments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 436,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.1.2",
+                "title": "(2) La force et l’auréole . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 440,
+                "children": []
+              }
+            ]
+          },
+          {
+            "kind": "subsection",
+            "number": "18.2",
+            "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 445,
+            "children": [
+              {
+                "kind": "subsubsection",
+                "number": "18.2.1",
+                "title": "(1) Le muscle et la tripe (yang enterre yin (1)) . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 445,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.2",
+                "title": "(2) Histoire d’une vie : un cycle en trois mouvements . . . . . . . . . . . . . . . . .",
+                "start_page": 449,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.2",
+                "title": "2. (b) Le Superpère (yang enterre yin (2)) . . . . . . . . . . . . . . . . . . .",
+                "start_page": 452,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.2",
+                "title": "3. (c) Les retrouvailles (le réveil du yin(1)) . . . . . . . . . . . . . . . . . .",
+                "start_page": 455,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.2",
+                "title": "4. (d) L’acceptation (le réveil du yin (2)) . . . . . . . . . . . . . . . . . . .",
+                "start_page": 459,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.3",
+                "title": "Le couple . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 462,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.3",
+                "title": "2. (b) Les époux ennemis (yang enterre yin (3)) . . . . . . . . . . . . . . . .",
+                "start_page": 464,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.3",
+                "title": "3. (c) La moitié et le tout - ou la fêlure . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 467,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.3",
+                "title": "4. (d) Connaissance archétype et conditionnement . . . . . . . . . . . . . .",
+                "start_page": 471,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.4",
+                "title": "Notre Mère la Mort . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 472,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.4",
+                "title": "2. La Bienaimée . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 475,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.4",
+                "title": "3. Le messager . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 477,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.4",
+                "title": "4. (d) Angela - ou l’adieu et l’au-revoir . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 481,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.5",
+                "title": "Refus et acceptation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 483,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.5",
+                "title": "2. (b) Le cycle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 486,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.5",
+                "title": "3. (c) Les conjoints - ou l’énigme du \"Mal\" . . . . . . . . . . . . . . . . . .",
+                "start_page": 489,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.5",
+                "title": "4. Yang joue les yin - ou le rôle du Maître . . . . . . . . . . . . . . . . . . .",
+                "start_page": 491,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "La mathématique yin et yang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 494,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "2. (b) La belle inconnue . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 496,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "3. (c) Désir et rigueur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 497,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "4. (d) La mer qui monte. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 498,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "5. (e) Les neufs mois et la mer qui monte . . . . . . . . . . . . . . . . . . .",
+                "start_page": 503,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "6. (f) Les Obsèques du Yin (yang enterre yin (4)) . . . . . . . . . . . . . . .",
+                "start_page": 506,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.6",
+                "title": "7. (g) Supermaman ou Superpapa . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 509,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "Le renversement du yin et du yang . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 510,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "2. Rétrospective (1) ou les trois volets d’un tableau . . . . . . . . . . . . . .",
+                "start_page": 513,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "3. Rétrospective (2) ou le noeud . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 516,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "4. (d) Les parents - ou le coeur du conflit . . . . . . . . . . . . . . . . . . .",
+                "start_page": 517,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "5. (e) Le Père ennemi (3) - ou yang enterre yang . . . . . . . . . . . . . . .",
+                "start_page": 524,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "6. (f) La flèche et la vague . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 525,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "7. (g) Le mystère du conflit . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 527,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.7",
+                "title": "8. (h) Le renversement (2) - ou la révolte ambigüe . . . . . . . . . . . . . .",
+                "start_page": 531,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.8",
+                "title": "Maîtres et Serviteur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 534,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.8",
+                "title": "2. (b) Frères et époux - ou la double signature . . . . . . . . . . . . . . . . .",
+                "start_page": 536,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.8",
+                "title": "3. (c) Yin le Serviteur, et les nouveaux maîtres . . . . . . . . . . . . . . . .",
+                "start_page": 541,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.8",
+                "title": "4. (d) Yin le Serviteur (2), et la générosité . . . . . . . . . . . . . . . . . . .",
+                "start_page": 546,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.9",
+                "title": "La griffe dans le velours . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 552,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.9",
+                "title": "2. (b) Le renversement (4) - ou le cirque conjugal . . . . . . . . . . . . . . .",
+                "start_page": 556,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.9",
+                "title": "3. (c) La violence ingénue - ou la passation . . . . . . . . . . . . . . . . . .",
+                "start_page": 558,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.9",
+                "title": "4. (d) L’esclave et le pantin - ou les vannes . . . . . . . . . . . . . . . . . .",
+                "start_page": 560,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "La violence - ou les jeux et l’aiguillon . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 563,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "2.(b) La mécanique et la liberté . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 566,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "3.(c) L’avidité - ou la mauvaise affaire . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 568,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "4.(d) Les deux connaissances ou la peur de connaître . . . . . . . . . . . . .",
+                "start_page": 570,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "5.(e) Le nerf secret . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 573,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "6.(f) Passion et fringale - ou l’escalade . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 574,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "7.(g) Papa-gâteau . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 576,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.10",
+                "title": "8.Le nerf dans le nerf - ou le nain et le géant . . . . . . . . . . . . . . . . .",
+                "start_page": 578,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "L’autre Soi-même . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 581,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "2.(b) Innocence et conflit - ou la pierre d’achoppement . . . . . . . . . . . .",
+                "start_page": 585,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "3.(c) La circonstance providentielle - ou l’ Apothéose . . . . . . . . . . . .",
+                "start_page": 587,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "4.(d) Le désaveu (1) - ou le rappel . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 591,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "5.(f) La mise en scène - ou \"la seconde nature\" . . . . . . . . . . . . . . . .",
+                "start_page": 599,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "6.(g)Un autre soi-même - ou identification et conflit . . . . . . . . . . . . .",
+                "start_page": 603,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.11",
+                "title": "7.(h) Le frère ennemi - ou la passation (2) . . . . . . . . . . . . . . . . . .",
+                "start_page": 605,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "Conflit et découverte - ou l’énigme du Mal . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 611,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "2.(b) Compréhension et renouvellement . . . . . . . . . . . . . . . . . . .",
+                "start_page": 613,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "3.(c) La cause de la violence sans cause . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 616,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "4.(d) Nichidatsu Fujii Guruji - ou le soleil et ses planètes . . . . . . . . . .",
+                "start_page": 619,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "5.(e) La prière et le conflit . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 625,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "6.(f) Conviction et connaissance . . . . . . . . . . . . . . . . . . . . . . .",
+                "start_page": 628,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "7.(g) Le fer le plus brûlant - ou le tournant . . . . . . . . . . . . . . . . . .",
+                "start_page": 630,
+                "children": []
+              },
+              {
+                "kind": "subsubsection",
+                "number": "18.2.12",
+                "title": "8.(h) La chaîne sans fin - ou la passation (3) . . . . . . . . . . . . . . . . .",
+                "start_page": 631,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "part",
+    "number": "IV",
+    "title": "Troisième partie : L’ENTERREMENT (III) ou les Quatre Opérations",
+    "start_page": 633,
+    "children": [
+      {
+        "kind": "subsection",
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 635,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.3.1",
+            "title": "(1) Le devoir accompli - ou l’instant de vérité . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 635,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.3.2",
+            "title": "(2) Les points sur les i . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 644,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "subsection",
+        "number": "18.4",
+        "title": "La danse macabre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 654,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.4.1",
+            "title": "(1) Requiem pour un vague squelette . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 654,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.4.2",
+            "title": "(2) La profession de foi - ou le vrai dans le faux . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 659,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.4.3",
+            "title": "(3) La mélodie au tombeau - ou la suffisance . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 662,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "subsection",
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 666,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.5.1",
+            "title": "(0) Le détective - ou la vie en rose . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 666,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.1",
+            "title": "1. Les quatre opérations - ou \"mise en ordre\" d’une enquête . . . . . . . . .",
+            "start_page": 668,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.2",
+            "title": "(1) Le magot . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 669,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.2",
+            "title": "2. Les manoeuvres (\"Cohomologie étale\") . . . . . . . . . . . . . . . . . . .",
+            "start_page": 674,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.3",
+            "title": "(2) Le partage (\"Dualité - Cristaux\") . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 724,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.3",
+            "title": "2. b. Gloire à gogo - ou l’ambiguïté . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 727,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.3",
+            "title": "3. c.Les joyaux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 732,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.4",
+            "title": "(3) L’ APOTHEOSE (\"Coefficients de De Rham et D-Modules\") . . . . . . . . . .",
+            "start_page": 734,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.4",
+            "title": "2. b. L’oeuvre. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 740,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.4",
+            "title": "3. c.. . . et l’aubaine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 746,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.4",
+            "title": "4. d. Le jour de gloire . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 748,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.5",
+            "title": "Le seuil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 837,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.6",
+            "title": "(5) L’album de famille . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 841,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.7",
+            "title": "L’escalade (2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 865,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.8",
+            "title": "Les pompes funèbres - \"Im dienste der wissenschaft\" . . . . . . . . . . . . . . . . .",
+            "start_page": 866,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "Le sixième clou (au cercueil) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 871,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "2. b. La bonne surprise . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 872,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "3. c. Celui qui sait attendre . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 875,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "4. d. La valse des pères . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 879,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "5. e. Monsieur Verdoux - ou le cavalier servant . . . . . . . . . . . . . . . .",
+            "start_page": 882,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "6. f. Les basses besognes . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 885,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.5.9",
+            "title": "7. g. Cinq thèses pour un massacre - ou la piété filiale . . . . . . . . . . . .",
+            "start_page": 887,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "subsection",
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 894,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.6.1",
+            "title": "(1) Ce qui reste en suspens . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 894,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.6.2",
+            "title": "(2) L’avare et le croulant . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 896,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.6.3",
+            "title": "(3) Le tour des chantiers - ou outils et vision . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 897,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "subsection",
+        "number": "18.7",
+        "title": "(7) Les fruits du soir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 908,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.7.1",
+            "title": "(1) Le respect . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 908,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.7.2",
+            "title": "Le don . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 912,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.7.3",
+            "title": "(3) le messager (2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 913,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.7.4",
+            "title": "(4) Le paradis perdu (2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 915,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "subsection",
+        "number": "18.8",
+        "title": "Découverte d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 916,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.8.1",
+            "title": "(1) premier souffle - ou le constat . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 916,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.8.2",
+            "title": "(2) Deuxième souffle - ou l’enquête . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 920,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.8.3",
+            "title": "(3) troisième souffle - ou découverte de la violence . . . . . . . . . . . . . . . . . .",
+            "start_page": 922,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.8.4",
+            "title": "(4) La fidélité - ou la mathématique au féminin . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 924,
+            "children": []
+          }
+        ]
+      },
+      {
+        "kind": "subsection",
+        "number": "18.9",
+        "title": "De Profundis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "start_page": 926,
+        "children": [
+          {
+            "kind": "subsubsection",
+            "number": "18.9.1",
+            "title": "(1) Gratitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 926,
+            "children": []
+          },
+          {
+            "kind": "subsubsection",
+            "number": "18.9.2",
+            "title": "(2) L’amie . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "start_page": 928,
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1869 @@
+[
+  {
+    "id": "M1",
+    "kind": "methodological",
+    "statement_fr": "L'innocence est le pouvoir rénovateur",
+    "statement_en": "Innocence is the renewing power",
+    "linked_math_ids": [
+      "T4",
+      "T5",
+      "T6"
+    ],
+    "n_paragraphs": 59,
+    "n_pages": 53,
+    "page_min": 31,
+    "page_max": 923,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 19
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 11
+      },
+      {
+        "number": "2.11",
+        "title": "L’éventail magique - ou l’innocence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "2.14",
+        "title": "Mutation de la notion d’espace - ou le souffle et la foi . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Mebkhout",
+        "count": 6
+      },
+      {
+        "name": "Weil",
+        "count": 4
+      },
+      {
+        "name": "Deligne",
+        "count": 4
+      },
+      {
+        "name": "Bourbaki",
+        "count": 3
+      },
+      {
+        "name": "Grothendieck",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 198,
+        "quote": "vité en nous, s’exprime spontanément par l’émerveillement. Et c’est dans l’émerveillement aussi d’une indicible beauté en soi révélée par l’être aimé, que l’homme connaît la femme aimée et qu’elle le connaît. Quand l’émerveillement en la chose explorée ou en l’être aimé est absent, notre étreinte avec le monde est mutilée du meilleur qui est en elle - elle est mutilée de ce qui en fait une bénédiction pour soi et pour le monde. L’étreinte qui n’est un émerveillement est une étreinte sans force, simple reproduction d’un geste de possession. Elle est impuissante à engendrer autre chose que des r…"
+      },
+      {
+        "page": 562,
+        "quote": "jusqu’à aujourd’hui, à peu de choses près203 (*). S’il y a quelque chose de changé pourtant au cours de ces dernières années, c’est par l’apparition d’une réflexion dans le sillage de l’angoisse, qui rende compréhen- sible, et souvent évident, ce qui était apparu sous le masque menaçant de \"ce qui dépasse l’entendement\", du délirant ; et surtout, depuis deux ans, par l’apparition d’un regard sur moi-même, d’un regard d’intérêt et de sollicitude pour cette angoisse elle-même, qu’un mouvement réflexe d’une force péremptoire voudrait me faire me cacher à moi-même. Ou pour le dire autrement, ma re…"
+      }
+    ]
+  },
+  {
+    "id": "M2",
+    "kind": "methodological",
+    "statement_fr": "La belle maison reflète la structure cachée des choses",
+    "statement_en": "The beautiful house faithfully reflects the hidden structure of things",
+    "linked_math_ids": [
+      "T4",
+      "T5"
+    ],
+    "n_paragraphs": 5,
+    "n_pages": 5,
+    "page_min": 38,
+    "page_max": 759,
+    "sections_top5": [
+      {
+        "number": "2.5",
+        "title": "Les héritiers et le bâtisseur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.10",
+        "title": "La géométrie nouvelle - ou les épousailles du nombre et de la grandeur . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.11",
+        "title": "L’éventail magique - ou l’innocence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.12",
+        "title": "La topologie - ou l’arpentage des brumes . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 1
+      },
+      {
+        "name": "Mebkhout",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 48,
+        "quote": "à la \"géométrie\". Je me rappelle encore de cette impression saisissante (toute subjective certes), comme si je quittais des steppes arides et revêches, pour me retrouver soudain dans une sorte de \"pays promis\" aux richesses luxuriantes, se multipliant à l’infini partout où il plaît à la main de se poser, pour cueillir ou pour fouiller. . . Et cette impression de richesse accablante, au delà de toute mesure 31 , n’a fait que se confirmer et s’approfondir au cours des ans, jusqu’à aujourd’hui même. \u0005 p. P27 C’est dire que s’il y a une chose en mathématique qui (depuis toujours sans doute) me fas…"
+      },
+      {
+        "page": 38,
+        "quote": "2.5. Les héritiers et le bâtisseur Il est temps que je dise quelques mots ici sur mon oeuvre mathématique, qui a pris dans ma vie et y garde (à ma propre surprise) une place importante. Plus d’une fois dans Récoltes et Semailles je reviens sur cette oeuvre - parfois d’une façon clairement intelligible à chacun, et en d’autres moments en des termes tant soit peu techniques7 . Ces derniers passages vont en grande partie passer \"par dessus la tête\" non seulement du \"profane\", mais même du collègue mathématicien qui ne serait plus ou moins \"dans le coup\" des maths dont il y est question. Tu peux b…"
+      }
+    ]
+  },
+  {
+    "id": "M3",
+    "kind": "methodological",
+    "statement_fr": "Primauté de la vision sur la manipulation",
+    "statement_en": "Primacy of vision over manipulation",
+    "linked_math_ids": [
+      "T7"
+    ],
+    "n_paragraphs": 327,
+    "n_pages": 269,
+    "page_min": 31,
+    "page_max": 929,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 107
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 43
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 17
+      },
+      {
+        "number": "18.6",
+        "title": "Les chantiers désolés . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 10
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 95
+      },
+      {
+        "name": "Mebkhout",
+        "count": 67
+      },
+      {
+        "name": "Verdier",
+        "count": 44
+      },
+      {
+        "name": "Serre",
+        "count": 41
+      },
+      {
+        "name": "Weil",
+        "count": 33
+      }
+    ],
+    "quotes": [
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      },
+      {
+        "page": 175,
+        "quote": "8.5. (29) Le Père ennemi (1) Le genre d’élèves qui ont commencé à travailler avec moi après le tournant de 1970, dans le milieu complètement différent d’une université de province, a été très différent aussi des élèves d’avant. Il n’y a en a plus eu que deux qui ont travaillé avec moi au niveau d’une thèse de doctorat d’état. Le travail des autres s’est situé au niveau du DEA ou de thèses de doctorat de troisième cycle. Je devrais encore inclure un bon nombre d’étudiants qui ont accroché fortement à certains \"cours\" d’initiation à la recherche, lesquels ont été l’occasion pour eux de se poser …"
+      }
+    ]
+  },
+  {
+    "id": "M4",
+    "kind": "methodological",
+    "statement_fr": "Nommer les choses, premier moyen de les appréhender",
+    "statement_en": "To name things is the first way to grasp them",
+    "linked_math_ids": [],
+    "n_paragraphs": 83,
+    "n_pages": 77,
+    "page_min": 41,
+    "page_max": 920,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 27
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 15
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "2.7",
+        "title": "La \"grande idée\" - ou les arbres et la forêt . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 19
+      },
+      {
+        "name": "Serre",
+        "count": 13
+      },
+      {
+        "name": "Mebkhout",
+        "count": 10
+      },
+      {
+        "name": "Riemann",
+        "count": 7
+      },
+      {
+        "name": "Weil",
+        "count": 6
+      }
+    ],
+    "quotes": [
+      {
+        "page": 852,
+        "quote": "de Serre à ma personne ou à mon oeuvre la moindre trace d’antagonisme, et il est clair pour moi qu’il n’y en a trace au niveau des forces profondes à l’oeuvre dans son acquiescement. Pour autant que je sache, mise à part la fameuse boutade, cet acquiescement s’est exprimé de façon purement passive seulement, par omis- sions sans plus. Mais ce \"feu vert\" tacite donné à un Enterrement de vastes dimensions, assorti d’opérations à tel point énormes parfois qu’elles semblent définir et le bon sens et la décence, m’apparaît à présent comme le \"pendant\" indispensable et crucial, le \"négatif\" en quelq…"
+      },
+      {
+        "page": 716,
+        "quote": "qu’il faut le faire ! Non pas par quelque austère \"obligation\" ou devoir qu’on s’imposerait, mais parce qu’on ne peut (ou du moins, que moi, je ne peux) en faire l’économie, si je veux établir un contact intime avec la chose sondée, y \"pénétrer\". C’est par ce travail-là, en se \"frottant\" aux choses qu’on veut connaître, à longueur de jours, de semaines voire d’années, qu’on les \"connaît\" en effet - et c’est de cette connaissance seulement, fruit d’un travail souvent ardu et qui ne paye pas de mine, que parfois autre chose jaillit, cette \"étincelle\" dont je parlais avant-hier, qui soudain renou…"
+      }
+    ]
+  },
+  {
+    "id": "M5",
+    "kind": "methodological",
+    "statement_fr": "Découverte plutôt qu'invention",
+    "statement_en": "Discovery rather than invention",
+    "linked_math_ids": [],
+    "n_paragraphs": 298,
+    "n_pages": 245,
+    "page_min": 27,
+    "page_max": 925,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 51
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 50
+      },
+      {
+        "number": "18.8",
+        "title": "Découverte d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 20
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 15
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 11
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 53
+      },
+      {
+        "name": "Mebkhout",
+        "count": 26
+      },
+      {
+        "name": "Serre",
+        "count": 25
+      },
+      {
+        "name": "Verdier",
+        "count": 24
+      },
+      {
+        "name": "Weil",
+        "count": 18
+      }
+    ],
+    "quotes": [
+      {
+        "page": 852,
+        "quote": "de Serre à ma personne ou à mon oeuvre la moindre trace d’antagonisme, et il est clair pour moi qu’il n’y en a trace au niveau des forces profondes à l’oeuvre dans son acquiescement. Pour autant que je sache, mise à part la fameuse boutade, cet acquiescement s’est exprimé de façon purement passive seulement, par omis- sions sans plus. Mais ce \"feu vert\" tacite donné à un Enterrement de vastes dimensions, assorti d’opérations à tel point énormes parfois qu’elles semblent définir et le bon sens et la décence, m’apparaît à présent comme le \"pendant\" indispensable et crucial, le \"négatif\" en quelq…"
+      },
+      {
+        "page": 572,
+        "quote": "Le premier exemple venu là sous ma plume jette bien son jus - il a de quoi sûrement faire battre le coeur de tout jeune (ou même moins jeune) chercheur épris de gloire. Qui ne voudrait être le pionnier intrépide de sciences encore en gésine, et à ce titre figurer en bonne place dans tous les manuels, tels un Képler, père de l’astronomie moderne ! Mais quand il s’agit (comme l’ont fait Képler et d’autres) de filer tenacement son propre fil dans la solitude et dans l’indifférence de tous (quand ce n’est le dédain ou l’hostilité), pendant trente ans ou ne serait-ce que pendant un seul - alors il …"
+      }
+    ]
+  },
+  {
+    "id": "E1",
+    "kind": "ethical",
+    "statement_fr": "L'éthique du mathématicien",
+    "statement_en": "The ethics of the mathematician",
+    "linked_math_ids": [],
+    "n_paragraphs": 48,
+    "n_pages": 38,
+    "page_min": 81,
+    "page_max": 895,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 13
+      },
+      {
+        "number": "8.8",
+        "title": "(32) L’éthique du mathématicien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "9.1",
+        "title": "(33) La note - ou la nouvelle éthique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "3.7",
+        "title": "Le respect et la fortitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 10
+      },
+      {
+        "name": "Weil",
+        "count": 6
+      },
+      {
+        "name": "Dieudonné",
+        "count": 6
+      },
+      {
+        "name": "Bourbaki",
+        "count": 5
+      },
+      {
+        "name": "Serre",
+        "count": 5
+      }
+    ],
+    "quotes": [
+      {
+        "page": 184,
+        "quote": "voir \"le premier venu\" s’arroger le droit de marcher dans des chasses gardées et d’y prendre quelque menu gibier qui ne revient qu’aux maîtres de ces lieux. . . Cette irritation a des rationalisations toutes trouvées, qui ont plus noble allure, on s’en doute. Ce n’est pas ma modeste personne qui est en jeu mais non, mais l’amour \u0005 p. 78 de l’art et de la mathématique, ce jeune homme qui n’a pas même l’excu se d’être génial le genre pataud plutôt il va tout abîmer malheur à nous, si encore il faisait les choses mieux que je ne sais le faire, mais les beaux ordonnancements que j’avais prévus tou…"
+      },
+      {
+        "page": 874,
+        "quote": "t-il semblé) le formalisme géométrico-algébrique que j’avais développé dans les années soixante. De ce point de vue donc, j’estime qu’il a fait un travail utile et en tous points honorable, et la \"surprise\" dont je parlais tantôt a été bel et bien \"une bonne surprise\". Ce travail a consisté, très exactement, à mettre sous forme \"canonique\" et publiable tel quel (suivant les cri- tères rigoristes qui étaient encore les miens à l’époque) un ensemble d’idées, d’énoncés et de démonstrations, qui avaient été fournis par moi. Faire un tel travail d’exposition fait partie du métier de mathématicien, …"
+      }
+    ]
+  },
+  {
+    "id": "E2",
+    "kind": "ethical",
+    "statement_fr": "Le devoir de respect",
+    "statement_en": "The duty of respect",
+    "linked_math_ids": [],
+    "n_paragraphs": 84,
+    "n_pages": 77,
+    "page_min": 73,
+    "page_max": 926,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 20
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 10
+      },
+      {
+        "number": "4.2",
+        "title": "(II) Un acte de respect . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "18.7",
+        "title": "(7) Les fruits du soir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "3.7",
+        "title": "Le respect et la fortitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 9
+      },
+      {
+        "name": "Mebkhout",
+        "count": 9
+      },
+      {
+        "name": "Bourbaki",
+        "count": 7
+      },
+      {
+        "name": "Serre",
+        "count": 6
+      },
+      {
+        "name": "Verdier",
+        "count": 6
+      }
+    ],
+    "quotes": [
+      {
+        "page": 754,
+        "quote": "d’approches de la mathématique différentes de la sienne, et un propos délibéré qui s’est développé en lui peu à peu, d’enfermer son appréhension des choses mathématiques et de la mathématique dans une vue (ou des \"oeillères\", aurais-je envie d’écrire) purement technique ou techniciste, en se fermant à tout ce qui s’apparente à une vision ; à quelque chose, donc, qui dépasserait l’énoncé (ou ensemble d’énoncés) tangible, immédiat, prouvable ou (à la rigueur) prenant la forme de la conjecture \"pure et dure\", aux contours entièrement tran- chés, \"close\" en somme (sauf qu’il reste encore à la prou…"
+      },
+      {
+        "page": 177,
+        "quote": "de rigueur d’un amical respect s’exprime (quand l’occasion est bonne) une affectation de dédain désinvolte et délicatement dosé. . . De telles situations d’ambivalence, à vrai dire, ne sont pas particulières à ma relation à certains de mes élèves ou ex-élèves. En fait, elles ont abondé à travers toute ma vie d’adulte, depuis au moins l’âge de trente ans (c’est-à-dire depuis la mort de ma mère). Il en a été ainsi aussi bien dans ma vie sentimentale ou conjugale, que dans ma relation aux hommes et, plus précisément, à des hommes surtout qui sont nettement plus jeunes que moi. J’ai fini par compr…"
+      }
+    ]
+  },
+  {
+    "id": "E3",
+    "kind": "ethical",
+    "statement_fr": "Critique du mépris",
+    "statement_en": "Critique of contempt",
+    "linked_math_ids": [],
+    "n_paragraphs": 202,
+    "n_pages": 169,
+    "page_min": 37,
+    "page_max": 914,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 48
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 32
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 17
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 10
+      },
+      {
+        "number": "4.2",
+        "title": "(II) Un acte de respect . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 43
+      },
+      {
+        "name": "Mebkhout",
+        "count": 21
+      },
+      {
+        "name": "Verdier",
+        "count": 15
+      },
+      {
+        "name": "Weil",
+        "count": 12
+      },
+      {
+        "name": "Serre",
+        "count": 10
+      }
+    ],
+    "quotes": [
+      {
+        "page": 852,
+        "quote": "de Serre à ma personne ou à mon oeuvre la moindre trace d’antagonisme, et il est clair pour moi qu’il n’y en a trace au niveau des forces profondes à l’oeuvre dans son acquiescement. Pour autant que je sache, mise à part la fameuse boutade, cet acquiescement s’est exprimé de façon purement passive seulement, par omis- sions sans plus. Mais ce \"feu vert\" tacite donné à un Enterrement de vastes dimensions, assorti d’opérations à tel point énormes parfois qu’elles semblent définir et le bon sens et la décence, m’apparaît à présent comme le \"pendant\" indispensable et crucial, le \"négatif\" en quelq…"
+      },
+      {
+        "page": 572,
+        "quote": "Le premier exemple venu là sous ma plume jette bien son jus - il a de quoi sûrement faire battre le coeur de tout jeune (ou même moins jeune) chercheur épris de gloire. Qui ne voudrait être le pionnier intrépide de sciences encore en gésine, et à ce titre figurer en bonne place dans tous les manuels, tels un Képler, père de l’astronomie moderne ! Mais quand il s’agit (comme l’ont fait Képler et d’autres) de filer tenacement son propre fil dans la solitude et dans l’indifférence de tous (quand ce n’est le dédain ou l’hostilité), pendant trente ans ou ne serait-ce que pendant un seul - alors il …"
+      }
+    ]
+  },
+  {
+    "id": "E4",
+    "kind": "ethical",
+    "statement_fr": "Reconnaissance de la paternité",
+    "statement_en": "Acknowledging authorship / paternity",
+    "linked_math_ids": [],
+    "n_paragraphs": 32,
+    "n_pages": 31,
+    "page_min": 45,
+    "page_max": 881,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 17
+      },
+      {
+        "number": "15.1",
+        "title": "VII Le Colloque - ou faisceaux de Mebkhout et Perversité . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "3.16",
+        "title": "Amende honorable - ou l’esprit du temps (2) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 20
+      },
+      {
+        "name": "Mebkhout",
+        "count": 19
+      },
+      {
+        "name": "Verdier",
+        "count": 17
+      },
+      {
+        "name": "Riemann",
+        "count": 5
+      },
+      {
+        "name": "Hilbert",
+        "count": 5
+      }
+    ],
+    "quotes": [
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      },
+      {
+        "page": 718,
+        "quote": "- SGA 5 \", il me reste à donner quelques détails sur la façon dont s’est manifestée cette concertation, dans la présentation de \"la formule\" (des points fixes) dans l’édition-Illusie. J’ai déjà relevé précédemment (dans la sous-note \"Les bons samaritains\", n ◦ 1692 ) comment Illusie fait chorus à son ami, dans son introduction, pour donner l’impression que la publication de SGA 5 était suspendue à la démonstration de la sempiternelle formule de Lefschefez-Verdier. (Cette démonstration était disponible depuis 1964, et je l’avais bien sûr développée dans le séminaire oral, sans qu’ Illusie, qui …"
+      }
+    ]
+  },
+  {
+    "id": "S1",
+    "kind": "sociological",
+    "statement_fr": "L'enterrement : le travail enseveli par les héritiers",
+    "statement_en": "The Burial: the work entombed by the heirs",
+    "linked_math_ids": [
+      "T7",
+      "T8",
+      "T9",
+      "T10",
+      "T11",
+      "T12"
+    ],
+    "n_paragraphs": 608,
+    "n_pages": 418,
+    "page_min": 34,
+    "page_max": 929,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 219
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 147
+      },
+      {
+        "number": "16.1",
+        "title": "X Le Fourgon Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 22
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 20
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 20
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 153
+      },
+      {
+        "name": "Mebkhout",
+        "count": 67
+      },
+      {
+        "name": "Verdier",
+        "count": 51
+      },
+      {
+        "name": "Serre",
+        "count": 48
+      },
+      {
+        "name": "Grothendieck",
+        "count": 39
+      }
+    ],
+    "quotes": [
+      {
+        "page": 852,
+        "quote": "de Serre à ma personne ou à mon oeuvre la moindre trace d’antagonisme, et il est clair pour moi qu’il n’y en a trace au niveau des forces profondes à l’oeuvre dans son acquiescement. Pour autant que je sache, mise à part la fameuse boutade, cet acquiescement s’est exprimé de façon purement passive seulement, par omis- sions sans plus. Mais ce \"feu vert\" tacite donné à un Enterrement de vastes dimensions, assorti d’opérations à tel point énormes parfois qu’elles semblent définir et le bon sens et la décence, m’apparaît à présent comme le \"pendant\" indispensable et crucial, le \"négatif\" en quelq…"
+      },
+      {
+        "page": 898,
+        "quote": "pour autant bâcler ce peu qui reste encore à voir et à dire. . . ), et de faire retour en moi-même. . . En plus du travail sur les notes, il y a autre chose ces derniers jours qui fait diversion. C’est la reprise, comme malgré moi, d’une réflexion mathématique. J’ai compris depuis quelques jours qu’une construction en forme d’une théorie des motifs, avec toute l’ampleur que je lui voyais il y a vingt ans, n’est nullement aussi loin \"à l’horizon\" qu’il m’avait semblé. Il se pourrait même qu’une théorie \"pleinement adulte\", avec le formalisme complet des six opérations (plus la bidualité), soit …"
+      }
+    ]
+  },
+  {
+    "id": "S2",
+    "kind": "sociological",
+    "statement_fr": "Consensus déontologique et contrôle de l'information",
+    "statement_en": "Deontological consensus and control of information",
+    "linked_math_ids": [
+      "NT4",
+      "NT7",
+      "Y1"
+    ],
+    "n_paragraphs": 8,
+    "n_pages": 8,
+    "page_min": 184,
+    "page_max": 548,
+    "sections_top5": [
+      {
+        "number": "14.1",
+        "title": "IV Les motifs (enterrement d’une naissance) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "8.8",
+        "title": "(32) L’éthique du mathématicien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "12.31",
+        "title": "Consensus déontologique - et contrôle de l’information . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "13.3",
+        "title": "III La Mode - ou la Vie des Hommes illustres . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Dieudonné",
+        "count": 2
+      },
+      {
+        "name": "Chevalley",
+        "count": 2
+      },
+      {
+        "name": "Serre",
+        "count": 2
+      },
+      {
+        "name": "Bourbaki",
+        "count": 1
+      },
+      {
+        "name": "Deligne",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 184,
+        "quote": "voir \"le premier venu\" s’arroger le droit de marcher dans des chasses gardées et d’y prendre quelque menu gibier qui ne revient qu’aux maîtres de ces lieux. . . Cette irritation a des rationalisations toutes trouvées, qui ont plus noble allure, on s’en doute. Ce n’est pas ma modeste personne qui est en jeu mais non, mais l’amour \u0005 p. 78 de l’art et de la mathématique, ce jeune homme qui n’a pas même l’excu se d’être génial le genre pataud plutôt il va tout abîmer malheur à nous, si encore il faisait les choses mieux que je ne sais le faire, mais les beaux ordonnancements que j’avais prévus tou…"
+      },
+      {
+        "page": 548,
+        "quote": "moment donné cette impression d’un équilibre intérieur, d’une beauté qui ne laisse jamais sur sa faim. Le déséquilibre yin prend un tel caractère extrême, chez l’un de ces collègues, qu’il semble entièrement incapable, ne serait-ce que de formuler clairement et correctement la moindre définition, ou le moindre énoncé (sans même parler d’une idée. . . ) - alors que sur bien des choses il a une intuition profonde, et qu’il a introduit nombre d’idées importantes et fécondes. Elles ont pris corps à chaque fois par le travail d’autres que lui. Visiblement, il y a chez lui une répression d’une rare …"
+      }
+    ]
+  },
+  {
+    "id": "S3",
+    "kind": "sociological",
+    "statement_fr": "Le snobisme des jeunes",
+    "statement_en": "The snobbism of the young",
+    "linked_math_ids": [],
+    "n_paragraphs": 15,
+    "n_pages": 15,
+    "page_min": 115,
+    "page_max": 703,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "4.1",
+        "title": "(I) Le trèfle à cinq feuilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "9.1",
+        "title": "(33) La note - ou la nouvelle éthique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "9.4",
+        "title": "(36) Désir et méditation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Whitehead",
+        "count": 6
+      },
+      {
+        "name": "Deligne",
+        "count": 4
+      },
+      {
+        "name": "Serre",
+        "count": 3
+      },
+      {
+        "name": "Mebkhout",
+        "count": 2
+      },
+      {
+        "name": "Hironaka",
+        "count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "page": 196,
+        "quote": "monde, il m’arrive que désir et faim soient absents. Quand il s’agit du désir de connaissance de moi-même, alors ma connaissance de ma personne et des situations dans lesquelles je suis impliqué reste inerte, et j’agis non pas en connaissance de cause, mais au gré de simples mécanismes invétérés, avec toutes les conséquences que cela implique - un peu comme une voiture qui serait conduite par un ordinateur, non par une personne. Mais qu’il s’agisse de méditation ou de mathématique, je ne songerais pas à faire mine de \"travailler\" quand il n’y a pas désir, quand il n’y a pas cette faim. C’est p…"
+      },
+      {
+        "page": 188,
+        "quote": "ans de travail d’un chercheur débutant fortement motivé, contre une note aux CR de trois pages - combien aurait-elle coûté de deniers publics ? Il y a une absurdité qui saute aux yeux, cette disproportion énorme entre l’un et l’autre. Sûrement cette absurdité disparaît, si on prend la peine d’examiner les motivations profondes. Seul ce collègue et ancien ami est en mesure de sonder ses propres motivations, comme je suis seul en mesure de sonder les miennes. Mais sans avoir à aller bien loin, je sais bien que ce n’est pas l’afflux démesuré de la production mathématique vous savez, ni les denier…"
+      }
+    ]
+  },
+  {
+    "id": "S4",
+    "kind": "sociological",
+    "statement_fr": "La 'communauté mathématique' : fiction et réalité",
+    "statement_en": "The 'mathematical community': fiction and reality",
+    "linked_math_ids": [],
+    "n_paragraphs": 99,
+    "n_pages": 93,
+    "page_min": 27,
+    "page_max": 926,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 17
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 15
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "16.1",
+        "title": "X Le Fourgon Funèbre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "18.7",
+        "title": "(7) Les fruits du soir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 23
+      },
+      {
+        "name": "Serre",
+        "count": 16
+      },
+      {
+        "name": "Mebkhout",
+        "count": 10
+      },
+      {
+        "name": "Verdier",
+        "count": 9
+      },
+      {
+        "name": "Bourbaki",
+        "count": 9
+      }
+    ],
+    "quotes": [
+      {
+        "page": 848,
+        "quote": "était profondément ambiguë - et il a joué systématiquement sur cette relation tacite d’élève et d’héritier, qui représentait pour lui le moyen d’un pouvoir, tout en la reniant et en s’employant à enterrer et le maître, et sa vision. . . Il n’y avait aucune ambiguïté de cet ordre dans la relation entre Serre et moi - à aucun moment il n’entrait dans cette relation, de part ni d’autre, la moindre velléité de prise d’un \"pouvoir\" sur l’autre, ou celle d’utiliser cette relation à des fins de pouvoir. Je crois pouvoir dire, même, que de tels jeux de pouvoir n’existaient pas dans le \"milieu Bourbaki…"
+      },
+      {
+        "page": 177,
+        "quote": "de rigueur d’un amical respect s’exprime (quand l’occasion est bonne) une affectation de dédain désinvolte et délicatement dosé. . . De telles situations d’ambivalence, à vrai dire, ne sont pas particulières à ma relation à certains de mes élèves ou ex-élèves. En fait, elles ont abondé à travers toute ma vie d’adulte, depuis au moins l’âge de trente ans (c’est-à-dire depuis la mort de ma mère). Il en a été ainsi aussi bien dans ma vie sentimentale ou conjugale, que dans ma relation aux hommes et, plus précisément, à des hommes surtout qui sont nettement plus jeunes que moi. J’ai fini par compr…"
+      }
+    ]
+  },
+  {
+    "id": "S5",
+    "kind": "sociological",
+    "statement_fr": "L'esprit du temps",
+    "statement_en": "The spirit of the times",
+    "linked_math_ids": [],
+    "n_paragraphs": 14,
+    "n_pages": 12,
+    "page_min": 73,
+    "page_max": 912,
+    "sections_top5": [
+      {
+        "number": "3.16",
+        "title": "Amende honorable - ou l’esprit du temps (2) . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "18.7",
+        "title": "(7) Les fruits du soir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "3.1",
+        "title": "La lettre de mille pages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 4
+      },
+      {
+        "name": "Verdier",
+        "count": 2
+      },
+      {
+        "name": "Serre",
+        "count": 1
+      },
+      {
+        "name": "Mebkhout",
+        "count": 1
+      },
+      {
+        "name": "Grothendieck",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 388,
+        "quote": "bien clair pour moi que si Deligne n’avait été déchiré par cette contradiction profonde dans son travail même, la mathématique aujourd’hui ne ressemblerait pas à ce qu’elle est 121 (*) - qu’elle aurait connu, dans plusieurs de ses parties essentielles, des renouvellements amples comme celui dont j’avais été moi-même le principal instrument - celui-là même que ce même Deligne s’est acharné à contrer et à détourner ! 122 (** ) Nul doute aussi qu’il était tout désigné pour être l’âme d’une puissante école de géométrie, en continuation de celle qui s’était formée autour de moi - une école nourrie …"
+      },
+      {
+        "page": 544,
+        "quote": "j’y ai trouvé. Service d’une tâche, et au delà de la tâche, service d’autres hommes, avides comme nous de comprendre des choses petites et grandes, et de les comprendre à fond et jusqu’au bout. Ce \"service\" ne prenait pas visage de devoir austère ou d’ascèse. Il découlait spontanément et joyeusement d’un besoin intérieur, il exprimait une chose commune qui reliait ces hommes si différents. Et c’est ce même esprit encore que je reconnais dans le séminaire Cartan, où tant de mathématiciens français ont fait leurs premières armes, et plus tard (dans les années soixante) dans mon propre séminaire …"
+      }
+    ]
+  },
+  {
+    "id": "S6",
+    "kind": "sociological",
+    "statement_fr": "Pouvoir et création",
+    "statement_en": "Power and creation",
+    "linked_math_ids": [],
+    "n_paragraphs": 14,
+    "n_pages": 12,
+    "page_min": 91,
+    "page_max": 708,
+    "sections_top5": [
+      {
+        "number": "8.7",
+        "title": "(31) Le pouvoir de décourager . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "3.9",
+        "title": "Le dépouillement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "8.1",
+        "title": "(25) L’élève et le programme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "9.5",
+        "title": "(37) L’émerveillement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 3
+      },
+      {
+        "name": "Serre",
+        "count": 1
+      },
+      {
+        "name": "Bourbaki",
+        "count": 1
+      },
+      {
+        "name": "Galois",
+        "count": 1
+      },
+      {
+        "name": "Dieudonné",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 198,
+        "quote": "vité en nous, s’exprime spontanément par l’émerveillement. Et c’est dans l’émerveillement aussi d’une indicible beauté en soi révélée par l’être aimé, que l’homme connaît la femme aimée et qu’elle le connaît. Quand l’émerveillement en la chose explorée ou en l’être aimé est absent, notre étreinte avec le monde est mutilée du meilleur qui est en elle - elle est mutilée de ce qui en fait une bénédiction pour soi et pour le monde. L’étreinte qui n’est un émerveillement est une étreinte sans force, simple reproduction d’un geste de possession. Elle est impuissante à engendrer autre chose que des r…"
+      },
+      {
+        "page": 296,
+        "quote": "de lui, autant que lui de moi19 (*). Mais c’est près de dix ans seulement après cette rencontre, après 1975 et surtout depuis qu’il m’arrive de méditer sur le sens de ce que je vis et de ce dont je suis témoin, que j’ai commencé à sentir cette entrave en celui qui continuait à m’être cher. Et j’ai senti aussi, obscurément, que ce désaveu secret de ma personne et d’un rôle que j’avais eu dans des années cruciales de sa vie, était aussi, plus profondément, un désaveu de lui-même, (Il en est ainsi, sans doute, chaque fois que nous désavouons et \u0005 p. 229 voulons effacer quelque chose qui a bel et …"
+      }
+    ]
+  },
+  {
+    "id": "P1",
+    "kind": "psychological",
+    "statement_fr": "La fatuité, obstacle au pouvoir créateur",
+    "statement_en": "Fatuité (vanity), obstacle to creative power",
+    "linked_math_ids": [],
+    "n_paragraphs": 79,
+    "n_pages": 65,
+    "page_min": 29,
+    "page_max": 927,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 14
+      },
+      {
+        "number": "18.8",
+        "title": "Découverte d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "3.11",
+        "title": "Mouvement et structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "7.3",
+        "title": "(18) Vingt ans de fatuité, ou : l’ami infatigable . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 9
+      },
+      {
+        "name": "Chevalley",
+        "count": 6
+      },
+      {
+        "name": "Bourbaki",
+        "count": 6
+      },
+      {
+        "name": "Serre",
+        "count": 5
+      },
+      {
+        "name": "Mebkhout",
+        "count": 4
+      }
+    ],
+    "quotes": [
+      {
+        "page": 198,
+        "quote": "vité en nous, s’exprime spontanément par l’émerveillement. Et c’est dans l’émerveillement aussi d’une indicible beauté en soi révélée par l’être aimé, que l’homme connaît la femme aimée et qu’elle le connaît. Quand l’émerveillement en la chose explorée ou en l’être aimé est absent, notre étreinte avec le monde est mutilée du meilleur qui est en elle - elle est mutilée de ce qui en fait une bénédiction pour soi et pour le monde. L’étreinte qui n’est un émerveillement est une étreinte sans force, simple reproduction d’un geste de possession. Elle est impuissante à engendrer autre chose que des r…"
+      },
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      }
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "psychological",
+    "statement_fr": "La peur de jouer",
+    "statement_en": "The fear of playing",
+    "linked_math_ids": [],
+    "n_paragraphs": 29,
+    "n_pages": 26,
+    "page_min": 86,
+    "page_max": 914,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "6.10",
+        "title": "(14) Naissance de la crainte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "12.12",
+        "title": "∅ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "12.26",
+        "title": "La peur de jouer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Chevalley",
+        "count": 3
+      },
+      {
+        "name": "Bourbaki",
+        "count": 3
+      },
+      {
+        "name": "Dieudonné",
+        "count": 2
+      },
+      {
+        "name": "Weil",
+        "count": 2
+      },
+      {
+        "name": "Galois",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 175,
+        "quote": "8.5. (29) Le Père ennemi (1) Le genre d’élèves qui ont commencé à travailler avec moi après le tournant de 1970, dans le milieu complètement différent d’une université de province, a été très différent aussi des élèves d’avant. Il n’y a en a plus eu que deux qui ont travaillé avec moi au niveau d’une thèse de doctorat d’état. Le travail des autres s’est situé au niveau du DEA ou de thèses de doctorat de troisième cycle. Je devrais encore inclure un bon nombre d’étudiants qui ont accroché fortement à certains \"cours\" d’initiation à la recherche, lesquels ont été l’occasion pour eux de se poser …"
+      },
+      {
+        "page": 914,
+        "quote": "élèves et par là, les premiers dépositaires d’un certain héritage.) Cette \"cause\" (d’apparence relativement rationnelle) qu’est ma \"dissidence\", me paraît sans commune me- \u0005 p. 1227 sure pourtant avec le souffle de violence que j’ai senti dans une opération comme celle du massacre d’un \"splendide séminaire\", sous l’oeil complaisant de la Congrégation ; et sans commune mesure aussi avec l’ini- quité toute aussi violente qui s’étale dans un Colloque Pervers, aux applaudissements de la foule assemblée. Ce n’est pas non plus que j’étais un collègue ou un patron odieux, et trop craint pour que l’an…"
+      }
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "psychological",
+    "statement_fr": "L'importance d'être seul / solitude créatrice",
+    "statement_en": "The importance of being alone / creative solitude",
+    "linked_math_ids": [],
+    "n_paragraphs": 99,
+    "n_pages": 85,
+    "page_min": 31,
+    "page_max": 928,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 24
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "11.2",
+        "title": "(47) L’aventure solitaire . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "2.2",
+        "title": "L’importance d’être seul . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "2.21",
+        "title": "\"L’unique\" - ou le don de solitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Mebkhout",
+        "count": 20
+      },
+      {
+        "name": "Deligne",
+        "count": 15
+      },
+      {
+        "name": "Verdier",
+        "count": 9
+      },
+      {
+        "name": "Serre",
+        "count": 8
+      },
+      {
+        "name": "Galois",
+        "count": 5
+      }
+    ],
+    "quotes": [
+      {
+        "page": 572,
+        "quote": "Le premier exemple venu là sous ma plume jette bien son jus - il a de quoi sûrement faire battre le coeur de tout jeune (ou même moins jeune) chercheur épris de gloire. Qui ne voudrait être le pionnier intrépide de sciences encore en gésine, et à ce titre figurer en bonne place dans tous les manuels, tels un Képler, père de l’astronomie moderne ! Mais quand il s’agit (comme l’ont fait Képler et d’autres) de filer tenacement son propre fil dans la solitude et dans l’indifférence de tous (quand ce n’est le dédain ou l’hostilité), pendant trente ans ou ne serait-ce que pendant un seul - alors il …"
+      },
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      }
+    ]
+  },
+  {
+    "id": "P4",
+    "kind": "psychological",
+    "statement_fr": "Désir et émerveillement",
+    "statement_en": "Desire and wonder",
+    "linked_math_ids": [],
+    "n_paragraphs": 114,
+    "n_pages": 100,
+    "page_min": 28,
+    "page_max": 927,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 34
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 10
+      },
+      {
+        "number": "9.4",
+        "title": "(36) Désir et méditation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "14.2",
+        "title": "V Mon ami Pierre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "9.5",
+        "title": "(37) L’émerveillement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 12
+      },
+      {
+        "name": "Serre",
+        "count": 7
+      },
+      {
+        "name": "Mebkhout",
+        "count": 5
+      },
+      {
+        "name": "Galois",
+        "count": 5
+      },
+      {
+        "name": "Krishnamurti",
+        "count": 3
+      }
+    ],
+    "quotes": [
+      {
+        "page": 572,
+        "quote": "Le premier exemple venu là sous ma plume jette bien son jus - il a de quoi sûrement faire battre le coeur de tout jeune (ou même moins jeune) chercheur épris de gloire. Qui ne voudrait être le pionnier intrépide de sciences encore en gésine, et à ce titre figurer en bonne place dans tous les manuels, tels un Képler, père de l’astronomie moderne ! Mais quand il s’agit (comme l’ont fait Képler et d’autres) de filer tenacement son propre fil dans la solitude et dans l’indifférence de tous (quand ce n’est le dédain ou l’hostilité), pendant trente ans ou ne serait-ce que pendant un seul - alors il …"
+      },
+      {
+        "page": 198,
+        "quote": "vité en nous, s’exprime spontanément par l’émerveillement. Et c’est dans l’émerveillement aussi d’une indicible beauté en soi révélée par l’être aimé, que l’homme connaît la femme aimée et qu’elle le connaît. Quand l’émerveillement en la chose explorée ou en l’être aimé est absent, notre étreinte avec le monde est mutilée du meilleur qui est en elle - elle est mutilée de ce qui en fait une bénédiction pour soi et pour le monde. L’étreinte qui n’est un émerveillement est une étreinte sans force, simple reproduction d’un geste de possession. Elle est impuissante à engendrer autre chose que des r…"
+      }
+    ]
+  },
+  {
+    "id": "P5",
+    "kind": "psychological",
+    "statement_fr": "Renouvellement intérieur",
+    "statement_en": "Inner renewal",
+    "linked_math_ids": [],
+    "n_paragraphs": 111,
+    "n_pages": 101,
+    "page_min": 29,
+    "page_max": 927,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 19
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 14
+      },
+      {
+        "number": "15.3",
+        "title": "IX Mes élèves . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 6
+      },
+      {
+        "number": "18.7",
+        "title": "(7) Les fruits du soir . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "13.2",
+        "title": "II Les orphelins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 13
+      },
+      {
+        "name": "Serre",
+        "count": 8
+      },
+      {
+        "name": "Mebkhout",
+        "count": 8
+      },
+      {
+        "name": "Weil",
+        "count": 6
+      },
+      {
+        "name": "Krishnamurti",
+        "count": 6
+      }
+    ],
+    "quotes": [
+      {
+        "page": 572,
+        "quote": "Le premier exemple venu là sous ma plume jette bien son jus - il a de quoi sûrement faire battre le coeur de tout jeune (ou même moins jeune) chercheur épris de gloire. Qui ne voudrait être le pionnier intrépide de sciences encore en gésine, et à ce titre figurer en bonne place dans tous les manuels, tels un Képler, père de l’astronomie moderne ! Mais quand il s’agit (comme l’ont fait Képler et d’autres) de filer tenacement son propre fil dans la solitude et dans l’indifférence de tous (quand ce n’est le dédain ou l’hostilité), pendant trente ans ou ne serait-ce que pendant un seul - alors il …"
+      },
+      {
+        "page": 198,
+        "quote": "vité en nous, s’exprime spontanément par l’émerveillement. Et c’est dans l’émerveillement aussi d’une indicible beauté en soi révélée par l’être aimé, que l’homme connaît la femme aimée et qu’elle le connaît. Quand l’émerveillement en la chose explorée ou en l’être aimé est absent, notre étreinte avec le monde est mutilée du meilleur qui est en elle - elle est mutilée de ce qui en fait une bénédiction pour soi et pour le monde. L’étreinte qui n’est un émerveillement est une étreinte sans force, simple reproduction d’un geste de possession. Elle est impuissante à engendrer autre chose que des r…"
+      }
+    ]
+  },
+  {
+    "id": "PO1",
+    "kind": "poetic",
+    "statement_fr": "L'enfant et la mère",
+    "statement_en": "The Child and the Mother",
+    "linked_math_ids": [],
+    "n_paragraphs": 68,
+    "n_pages": 62,
+    "page_min": 28,
+    "page_max": 851,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 27
+      },
+      {
+        "number": "2.17",
+        "title": "A la découverte de la Mère - ou les deux versants . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "2.18",
+        "title": "L’enfant et la Mère . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "2.1",
+        "title": "La magie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.6",
+        "title": "Point de vue et vision . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Weil",
+        "count": 2
+      },
+      {
+        "name": "Dieudonné",
+        "count": 2
+      },
+      {
+        "name": "Serre",
+        "count": 1
+      },
+      {
+        "name": "Cartan",
+        "count": 1
+      },
+      {
+        "name": "Schwartz",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 198,
+        "quote": "vité en nous, s’exprime spontanément par l’émerveillement. Et c’est dans l’émerveillement aussi d’une indicible beauté en soi révélée par l’être aimé, que l’homme connaît la femme aimée et qu’elle le connaît. Quand l’émerveillement en la chose explorée ou en l’être aimé est absent, notre étreinte avec le monde est mutilée du meilleur qui est en elle - elle est mutilée de ce qui en fait une bénédiction pour soi et pour le monde. L’étreinte qui n’est un émerveillement est une étreinte sans force, simple reproduction d’un geste de possession. Elle est impuissante à engendrer autre chose que des r…"
+      },
+      {
+        "page": 474,
+        "quote": "Ce grand retour est \"mis en scène\" et revécu au cours du jeu amoureux, pour culminer et s’accomplir dans un anéantissement, une extinction de l’être, une mort. Vivre dans sa plénitude l’acte amoureux, c’est aussi vivre sa propre mort, telle une \"naissance à rebours\" nous faisant retourner dans le giron maternel. 58 (**) Mais c’est aussi transgresser à la fois deux tabous d’une puissance considérable : le tabou de l’inceste, qui exclut \"la Mère\" comme objet de désir amoureux, et celui aussi qui (dans notre culture tout au moins) sépare \u0005 p. 509 et oppose, tels des ennemis irréconciliables, la v…"
+      }
+    ]
+  },
+  {
+    "id": "PO2",
+    "kind": "poetic",
+    "statement_fr": "Le rêve et le rêveur",
+    "statement_en": "The Dream and the Dreamer",
+    "linked_math_ids": [],
+    "n_paragraphs": 35,
+    "n_pages": 29,
+    "page_min": 86,
+    "page_max": 760,
+    "sections_top5": [
+      {
+        "number": "6.2",
+        "title": "(6) Le Rêveur . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 5
+      },
+      {
+        "number": "6.1",
+        "title": "(5) Le rêve interdit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "6.3",
+        "title": "(7) L’héritage de Galois . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "6.4",
+        "title": "(8) Rêve et démonstration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 5
+      },
+      {
+        "name": "Hodge",
+        "count": 3
+      },
+      {
+        "name": "Galois",
+        "count": 2
+      },
+      {
+        "name": "Grothendieck",
+        "count": 2
+      },
+      {
+        "name": "Chevalley",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 550,
+        "quote": "conjectural encore, me paraît comme l’âme, ou tout au moins comme une partie névralgique entre toutes, de cette science nouvelle, si vaste que jusqu’à aujourd’hui je n’avais pas songé encore à lui donner un nom. On pourrait l’appeler, peut-être, la géométrie arithmétique, suggérant par ce nom l’image d’une \"géométrie\" que l’on développerait \"au dessus de la base absolue\" Spec Z, et qui admet des \"spécialisations\" aussi bien en les \"géométries algébriques\" traditionnelles des différentes caractéristiques, qu’en des notions géométriques \"transcendantes\" (au dessus des corps de base R, C ou Q` . …"
+      },
+      {
+        "page": 214,
+        "quote": "10.4. (45) Le Guru-pas-Guru - ou le cheval à trois pattes Cela me ramène aussitôt à cette méditation qui s’était poursuivie de juillet à décembre 1981, après une période de quatre mois que je venais de passer dans une sorte de frénésie mathématique. Cette période un peu démentielle (très féconde d’ailleurs au point de vue maths3 (39)) avait pris fin, du jour au lendemain, à la suite d’un rêve. C’était un rêve qui décrivait, par une parabole d’une force sauvage irrésistible, ce qui était en train de se passer dans ma vie - une parabole de cette frénésie. Le message était d’une clarté fulgurante…"
+      }
+    ]
+  },
+  {
+    "id": "PO3",
+    "kind": "poetic",
+    "statement_fr": "Tous les chevaux du roi",
+    "statement_en": "All the king's horses",
+    "linked_math_ids": [],
+    "n_paragraphs": 3,
+    "n_pages": 3,
+    "page_min": 31,
+    "page_max": 58,
+    "sections_top5": [
+      {
+        "number": "2.1",
+        "title": "La magie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.13",
+        "title": "Les topos - ou le lit à deux places . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.16",
+        "title": "Les motifs - ou le coeur dans le coeur . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [],
+    "quotes": [
+      {
+        "page": 31,
+        "quote": "2. Promenade à travers une oeuvre ou l’ Enfant et la Mère Contents 2.1. La magie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31 2.2. L’importance d’être seul . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34 2.3. L’aventure intérieure - ou mythe et témoignage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36 2.4. Le tableau de moeurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37 2.5. Les héritiers et le bâtisseur . . . . . . . . . . . . . . . . . . . .…"
+      },
+      {
+        "page": 58,
+        "quote": "2.15. Tous les chevaux du roi. . . Oui, la rivière est profonde, et vastes et paisibles sont les eaux de mon enfance, dans un royaume que j’ai crû quitter il y a longtemps. Tous les chevaux du roi y pourraient boire ensemble à l’aise et tout leur saoul, sans les épuiser ! Elles viennent des glaciers, ardentes comme ces neiges lointaines, et elles ont la douceur de la glaise des plaines. Je viens de parler d’un de ces chevaux, qu’un enfant avait amené boire et qui a bu \u0005 p. P43 son content, longuement. Et j’en ai vu un autre venant boire un moment, sur les traces du même gamin si ça se trouve -…"
+      }
+    ]
+  },
+  {
+    "id": "PO4",
+    "kind": "poetic",
+    "statement_fr": "Le lit à deux places (les épousailles)",
+    "statement_en": "The double bed (the marriage of number and magnitude)",
+    "linked_math_ids": [],
+    "n_paragraphs": 26,
+    "n_pages": 25,
+    "page_min": 31,
+    "page_max": 822,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 14
+      },
+      {
+        "number": "2.10",
+        "title": "La géométrie nouvelle - ou les épousailles du nombre et de la grandeur . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.13",
+        "title": "Les topos - ou le lit à deux places . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.1",
+        "title": "La magie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Weil",
+        "count": 3
+      },
+      {
+        "name": "Serre",
+        "count": 1
+      },
+      {
+        "name": "Zariski",
+        "count": 1
+      },
+      {
+        "name": "Leray",
+        "count": 1
+      },
+      {
+        "name": "Bourbaki",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 70,
+        "quote": "et pour Darwin et pour Pasteur en biologie). J’ai eu connaissance seulement de deux \"moments\" dans l’histoire de la mathématique, où soit née une vision nouvelle de vaste envergure. L’un de ces moments est celui de la naissance de la mathématique, en tant que science au sens où nous l’entendons aujourd’hui, il y a 2500 ans, dans la Grèce antique. L’autre est, avant tout, celui de la naissance du calcul infinitésimal et intégral, au dix- septième siècle, époque marquée par les noms de Newton, Leibnitz, Descartes et d’autres. Pour autant que je sache, la vision née en l’un ou en l’autre moment a…"
+      },
+      {
+        "page": 474,
+        "quote": "Ce grand retour est \"mis en scène\" et revécu au cours du jeu amoureux, pour culminer et s’accomplir dans un anéantissement, une extinction de l’être, une mort. Vivre dans sa plénitude l’acte amoureux, c’est aussi vivre sa propre mort, telle une \"naissance à rebours\" nous faisant retourner dans le giron maternel. 58 (**) Mais c’est aussi transgresser à la fois deux tabous d’une puissance considérable : le tabou de l’inceste, qui exclut \"la Mère\" comme objet de désir amoureux, et celui aussi qui (dans notre culture tout au moins) sépare \u0005 p. 509 et oppose, tels des ennemis irréconciliables, la v…"
+      }
+    ]
+  },
+  {
+    "id": "PO5",
+    "kind": "poetic",
+    "statement_fr": "L'éventail magique",
+    "statement_en": "The magic fan",
+    "linked_math_ids": [],
+    "n_paragraphs": 17,
+    "n_pages": 16,
+    "page_min": 31,
+    "page_max": 891,
+    "sections_top5": [
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "2.11",
+        "title": "L’éventail magique - ou l’innocence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      },
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 2
+      },
+      {
+        "number": "2.1",
+        "title": "La magie des choses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      },
+      {
+        "number": "2.6",
+        "title": "Point de vue et vision . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 1
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 3
+      },
+      {
+        "name": "Hodge",
+        "count": 2
+      },
+      {
+        "name": "Mebkhout",
+        "count": 2
+      },
+      {
+        "name": "Serre",
+        "count": 2
+      },
+      {
+        "name": "Dieudonné",
+        "count": 1
+      }
+    ],
+    "quotes": [
+      {
+        "page": 744,
+        "quote": "des conditions d’holonomie (à la Sato) et de régularité (à la Mebkhout), est visiblement la bonne catégorie de \"coefficients de De Rham\" que je prévoyais dès les années soixante, et qui manquait encore à ma panoplie, en caractéristique nulle, pour compléter et pour relier entre elles, comme en un seul grand éventail, les \"coeffi- cients `-adiques\" que j’avais dégagés en 1963 ; c’est aussi la catégorie que Deligne avait essayé de saisir à la fin des années soixante, sans y arriver (semblait-il) d’une façon qui le satisfasse. Cette catégorie, visiblement, aura un rôle essentiel à jouer en géomét…"
+      },
+      {
+        "page": 624,
+        "quote": "vis-à-vis de leur maître, Nichidatsu Fujii Guruji, que j’ai aussi inclus \"la Prière\" dans ma vie quotidienne, en la chantant avant chacun des deux principaux repas de la journée, tout au moins quand je suis chez moi, ou chez des amis, ou avec des personnes dont je sais qu’elles n’en seront pas gênées 303 (**). C’est là une des choses de grand prix dont je suis redevable à Fujii Guruji et à ceux de ses disciples que j’ai connus et qui m’ont donné leur affection, sans se lasser de ma réticence à m’associer de près ou de loin à leurs activités missionaires. Il y a au Japon plusieurs millions de b…"
+      }
+    ]
+  },
+  {
+    "id": "PO6",
+    "kind": "poetic",
+    "statement_fr": "Yin et Yang",
+    "statement_en": "Yin and Yang",
+    "linked_math_ids": [],
+    "n_paragraphs": 376,
+    "n_pages": 221,
+    "page_min": 29,
+    "page_max": 927,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 301
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 28
+      },
+      {
+        "number": "18.8",
+        "title": "Découverte d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      },
+      {
+        "number": "3.10",
+        "title": "Quatre vagues dans un mouvement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 4
+      },
+      {
+        "number": "18.3",
+        "title": "Les derniers devoirs (ou la visite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 3
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 25
+      },
+      {
+        "name": "Serre",
+        "count": 14
+      },
+      {
+        "name": "Mebkhout",
+        "count": 6
+      },
+      {
+        "name": "Chevalley",
+        "count": 4
+      },
+      {
+        "name": "Grothendieck",
+        "count": 4
+      }
+    ],
+    "quotes": [
+      {
+        "page": 852,
+        "quote": "de Serre à ma personne ou à mon oeuvre la moindre trace d’antagonisme, et il est clair pour moi qu’il n’y en a trace au niveau des forces profondes à l’oeuvre dans son acquiescement. Pour autant que je sache, mise à part la fameuse boutade, cet acquiescement s’est exprimé de façon purement passive seulement, par omis- sions sans plus. Mais ce \"feu vert\" tacite donné à un Enterrement de vastes dimensions, assorti d’opérations à tel point énormes parfois qu’elles semblent définir et le bon sens et la décence, m’apparaît à présent comme le \"pendant\" indispensable et crucial, le \"négatif\" en quelq…"
+      },
+      {
+        "page": 572,
+        "quote": "Le premier exemple venu là sous ma plume jette bien son jus - il a de quoi sûrement faire battre le coeur de tout jeune (ou même moins jeune) chercheur épris de gloire. Qui ne voudrait être le pionnier intrépide de sciences encore en gésine, et à ce titre figurer en bonne place dans tous les manuels, tels un Képler, père de l’astronomie moderne ! Mais quand il s’agit (comme l’ont fait Képler et d’autres) de filer tenacement son propre fil dans la solitude et dans l’indifférence de tous (quand ce n’est le dédain ou l’hostilité), pendant trente ans ou ne serait-ce que pendant un seul - alors il …"
+      }
+    ]
+  },
+  {
+    "id": "PO7",
+    "kind": "poetic",
+    "statement_fr": "Récoltes et semailles (la métaphore-titre)",
+    "statement_en": "Harvest and sowing (the title metaphor)",
+    "linked_math_ids": [],
+    "n_paragraphs": 238,
+    "n_pages": 186,
+    "page_min": 27,
+    "page_max": 929,
+    "sections_top5": [
+      {
+        "number": "18.2",
+        "title": "LA CLEF DU YIN ET DU YANG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 44
+      },
+      {
+        "number": "18.5",
+        "title": "LES QUATRE OPERATIONS (sur une dépouille) . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 41
+      },
+      {
+        "number": "4.1",
+        "title": "(I) Le trèfle à cinq feuilles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 12
+      },
+      {
+        "number": "3.11",
+        "title": "Mouvement et structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 9
+      },
+      {
+        "number": "18.8",
+        "title": "Découverte d’un passé . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "count": 7
+      }
+    ],
+    "persons_top5": [
+      {
+        "name": "Deligne",
+        "count": 29
+      },
+      {
+        "name": "Serre",
+        "count": 20
+      },
+      {
+        "name": "Mebkhout",
+        "count": 15
+      },
+      {
+        "name": "Chevalley",
+        "count": 13
+      },
+      {
+        "name": "Bourbaki",
+        "count": 11
+      }
+    ],
+    "quotes": [
+      {
+        "page": 752,
+        "quote": "ordre qu’un théorème par lui-même), celle-ci ne peut se mesurer en termes strictement techniques. Il s’agit avant tout de sa puissance \"suggestive\", comme guide discret et sûr dans le voyage de découverte, nous soufflant aux moments sensibles \"la\" bonne notion à introduire, \"le\" bon énoncé à dégager et à prouver, \"la\" théorie qui reste à développer. C’est d’avoir oublié une telle vision-guide (après l’avoir enterrée) qui fait que dans la théorie cohomologique des variétés algébriques, le puissant élan des années soixante ait abouti, dès les années suivant mon départ, à un état de confusion et …"
+      },
+      {
+        "page": 914,
+        "quote": "élèves et par là, les premiers dépositaires d’un certain héritage.) Cette \"cause\" (d’apparence relativement rationnelle) qu’est ma \"dissidence\", me paraît sans commune me- \u0005 p. 1227 sure pourtant avec le souffle de violence que j’ai senti dans une opération comme celle du massacre d’un \"splendide séminaire\", sous l’oeil complaisant de la Congrégation ; et sans commune mesure aussi avec l’ini- quité toute aussi violente qui s’étale dans un Colloque Pervers, aux applaudissements de la foule assemblée. Ce n’est pas non plus que j’étais un collègue ou un patron odieux, et trop craint pour que l’an…"
+      }
+    ]
+  }
+]

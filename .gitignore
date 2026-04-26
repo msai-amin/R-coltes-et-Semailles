@@ -1,0 +1,7 @@
+work/.venv/
+work/data/RetS.raw.txt
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
